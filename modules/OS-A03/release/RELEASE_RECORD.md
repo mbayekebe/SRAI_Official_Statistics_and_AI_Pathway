@@ -1,7 +1,15 @@
-# OS-A03 publication staging record
+# OS-A03 release record: version 1.0
 
-Unit: OS-A03 Professional Obligations. Version: 0.2. Owner approval: 27 September 2026. Required learner product: professional judgement memorandum.
+Unit: OS-A03 Professional Obligations. Version 1.0, approved by the owner on 8 December 2026. Tag: `os-a03-v1.0.0`. Supersedes 0.2 (owner approved 27 September 2026; tag `os-a03-v0.2.0`). Required learner product: professional judgement memorandum with ten-principle screen.
 
-Public delivery: seven PDFs, a standalone notebook, the illustrated presentation and a video thumbnail. The exercise solutions are intentionally public at the owner's direction. Upload individual assets with stable filenames; link them on the OS-A03 module page. Keep the companion ZIP as an optional one-download convenience.
+## What changed since 0.2
 
-Publication status, 27 September 2026: approved assets are merged into pathway main; the OS-A03 website page and asset links are merged into django-production; the published lesson video is https://youtu.be/5nwDm-KUigk. Local website checks passed. Public deployment and live-link verification remain pending; synchronize release evidence with Operations, Dashboard and Studio as applicable.
+- Grounded in the ten United Nations Fundamental Principles of Official Statistics: six obligations (adding prevention of misuse) and a ten-principle screen with escalation of institutional duties.
+- New lesson chapters on prevention of misuse and on law, coordination and sovereignty; a map of the six obligations to the UN National Quality Assurance Framework (NQAF).
+- Practice exercises P5 to P7 (AI misquotation, ministry crop codes, NQAF self-assessment).
+- New independent assessment case (AI imputation in a livestock survey). The former assessment case is published as worked example W1 in the practice solutions.
+- Practice solutions published as a learner edition (`assessment/07_Practice_Solutions.pdf`). Assessor reasoning for the assessment case is restricted and not in this repository.
+
+## Public assets
+
+Nine files, listed with checksums in `PUBLIC_ASSET_MANIFEST.json` and `SHA256SUMS.txt`. The video thumbnail and other files of version 0.2 that are not part of 1.0 remain available at tag `os-a03-v0.2.0`.

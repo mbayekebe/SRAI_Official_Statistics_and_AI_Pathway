@@ -11,10 +11,19 @@ The pathway prepares official statisticians and enabling professionals to use ar
 - `modules` — controlled learning modules
 - `source-baseline` — preserved source documents and workbooks
 
-## First module
+## Released modules
 
-`OS-A01` — The National Information Ecosystem
+Each module is released under its own tag; the module pages on https://srai.mbayekebe.net/official-statistics/ link to the tagged files.
+
+| Module | Title | Version | Tag |
+|---|---|---|---|
+| `OS-A01` | The National Information Ecosystem | 1.0 | `os-a01-v1.0.0` |
+| `OS-A02` | AI Concepts for Official Statisticians | 1.0 | `os-a02-v1.0.0` |
+| `OS-A03` | Professional Obligations | 1.0 | `os-a03-v1.0.0` |
+| `OS-A04` | Use-Case Framing with a Principles Screen | 2.0 | `os-a04-v2.0.0` |
+
+Every case is synthetic (fictional country Kintaba). Each module's `release` folder holds its public asset manifest and checksums.
 
 ## Current status
 
-The source baseline has been recovered and verified. The pathway is in controlled development. No public release has yet been authorized.
+Released modules are listed above. Further modules are in controlled development.

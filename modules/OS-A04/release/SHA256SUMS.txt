@@ -1,0 +1,8 @@
+c847d48d473f7454d3a0a204ce2eec5b21da1e415e58132b750a94d738f727a2  modules/OS-A04/lesson/OS-A04-M02_Canonical_Lesson_Use_Case_Framing_v2.0.pdf
+b69962539dffd654f1261b9532c18dc0adc53429a87873c35b81a99d8c6e4588  modules/OS-A04/executive/OS-A04_Executive_Brief.pdf
+9a90bb2d345f9409653ba71b500f4a7592e7bb3b3cb0e102d6719f940666cb7d  modules/OS-A04/slides/OS-A04-M04_Presentation_v2.0.pdf
+c6d3836073d16dd84e664e2d71b801d71ee191a9fb489731ecd0b1f776ba35a6  modules/OS-A04/slides/OS-A04-M04_Presentation_v2.0.pptx
+edf3682c9b84eb091b49339df7c9a3fc7ae0d3977091553b8656ab9c05d05ce8  modules/OS-A04/practice/OS-A04-M05_Proposal_Cards.pdf
+767da4f99bce3929fd9e01b096662887f656d5361a0a14fe57365c8fb5549570  modules/OS-A04/practice/OS-A04-M05_Training_Workbook_Phase1E.xlsx
+fd2dae226b93db205e0c33ecf4ff9f7f570927136200eecdda334dd98db304a6  modules/OS-A04/data/OS-A04-M06_Synthetic_Inputs_v2.0.zip
+029701aeeba5f80e48a4aab2f18dfc0e236d8c7e2a6b3a70b61569a962115296  modules/OS-A04/assessment/OS-A04-M08_Learner_Assessment_v2.0.pdf

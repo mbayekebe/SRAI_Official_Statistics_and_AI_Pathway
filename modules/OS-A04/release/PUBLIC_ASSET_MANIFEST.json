@@ -1,0 +1,93 @@
+{
+  "module": "OS-A04",
+  "title": "Use-Case Framing with a Principles Screen",
+  "status": "released",
+  "approved": "2026-12-08",
+  "target_version": "2.0",
+  "target_tag": "os-a04-v2.0.0",
+  "required_product": "Use-case statement with principles screen",
+  "public_assets": 8,
+  "note": "Learner-facing files only. Facilitator guides, answer guides, assessor keys, reassessment cases and release records are not public.",
+  "assets": [
+    {
+      "key": "lesson",
+      "group": "LEARN",
+      "label": "Canonical lesson",
+      "description": "Study how to turn an idea for AI into a bounded, screened use-case statement.",
+      "action": "Open PDF",
+      "relative_path": "modules/OS-A04/lesson/OS-A04-M02_Canonical_Lesson_Use_Case_Framing_v2.0.pdf",
+      "bytes": 287286,
+      "sha256": "c847d48d473f7454d3a0a204ce2eec5b21da1e415e58132b750a94d738f727a2"
+    },
+    {
+      "key": "brief",
+      "group": "BRIEF",
+      "label": "Executive brief",
+      "description": "Review what leaders decide before any AI use case is built.",
+      "action": "Open PDF",
+      "relative_path": "modules/OS-A04/executive/OS-A04_Executive_Brief.pdf",
+      "bytes": 39747,
+      "sha256": "b69962539dffd654f1261b9532c18dc0adc53429a87873c35b81a99d8c6e4588"
+    },
+    {
+      "key": "presentation",
+      "group": "PRESENT",
+      "label": "Lesson presentation",
+      "description": "Review the lesson slides.",
+      "action": "Open PDF",
+      "relative_path": "modules/OS-A04/slides/OS-A04-M04_Presentation_v2.0.pdf",
+      "bytes": 136342,
+      "sha256": "9a90bb2d345f9409653ba71b500f4a7592e7bb3b3cb0e102d6719f940666cb7d"
+    },
+    {
+      "key": "presentation-pptx",
+      "group": "PRESENT",
+      "label": "Editable presentation",
+      "description": "Download the PowerPoint with speaker notes.",
+      "action": "Download PPTX",
+      "relative_path": "modules/OS-A04/slides/OS-A04-M04_Presentation_v2.0.pptx",
+      "bytes": 69060,
+      "sha256": "c6d3836073d16dd84e664e2d71b801d71ee191a9fb489731ecd0b1f776ba35a6"
+    },
+    {
+      "key": "cards",
+      "group": "PRACTISE",
+      "label": "Proposal cards",
+      "description": "Frame and screen eleven synthetic Kintaba proposals.",
+      "action": "Open PDF",
+      "relative_path": "modules/OS-A04/practice/OS-A04-M05_Proposal_Cards.pdf",
+      "bytes": 46246,
+      "sha256": "edf3682c9b84eb091b49339df7c9a3fc7ae0d3977091553b8656ab9c05d05ce8"
+    },
+    {
+      "key": "workbook",
+      "group": "PRACTISE",
+      "label": "Training workbook",
+      "description": "Record the use-case register row, principles screen and decision log.",
+      "action": "Open workbook",
+      "relative_path": "modules/OS-A04/practice/OS-A04-M05_Training_Workbook_Phase1E.xlsx",
+      "bytes": 74918,
+      "sha256": "767da4f99bce3929fd9e01b096662887f656d5361a0a14fe57365c8fb5549570"
+    },
+    {
+      "key": "data",
+      "group": "DATA",
+      "label": "Synthetic inputs",
+      "description": "Download the proposals and ecosystem assets used in practice.",
+      "action": "Download ZIP",
+      "relative_path": "modules/OS-A04/data/OS-A04-M06_Synthetic_Inputs_v2.0.zip",
+      "bytes": 2519,
+      "sha256": "fd2dae226b93db205e0c33ecf4ff9f7f570927136200eecdda334dd98db304a6"
+    },
+    {
+      "key": "assessment",
+      "group": "ASSESS",
+      "label": "Learner assessment",
+      "description": "Use the independent case, rubric and critical failures.",
+      "action": "Open PDF",
+      "relative_path": "modules/OS-A04/assessment/OS-A04-M08_Learner_Assessment_v2.0.pdf",
+      "bytes": 61743,
+      "sha256": "029701aeeba5f80e48a4aab2f18dfc0e236d8c7e2a6b3a70b61569a962115296"
+    }
+  ]
+}

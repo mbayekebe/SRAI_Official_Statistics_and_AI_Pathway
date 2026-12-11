@@ -1,0 +1,123 @@
+{
+  "module": "OS-B04",
+  "title": "AI-assisted Tabulation Planning and Analytical Reporting",
+  "status": "released",
+  "approved": "2026-12-11",
+  "target_version": "1.2",
+  "target_tag": "os-b04-v1.2.0",
+  "required_product": "Tabulation plan and analytical report",
+  "public_assets": 11,
+  "note": "Learner-facing files only. Facilitator guides, answer guides, assessor keys, reassessment cases and release records are not public.",
+  "assets": [
+    {
+      "key": "lesson",
+      "group": "LEARN",
+      "label": "Canonical lesson",
+      "description": "Study the complete questionnaire-to-report workflow and methods.",
+      "action": "Open PDF",
+      "relative_path": "modules/OS-B04/lesson/OS-B04_Canonical_Lesson_v1.2.pdf",
+      "bytes": 454369,
+      "sha256": "8ca4974a35e8ff68fce95528fb7b5f5fcc6e66fe5d013e57daec813146b15950"
+    },
+    {
+      "key": "presentation",
+      "group": "PRESENT",
+      "label": "Lesson presentation",
+      "description": "Review the 32-slide professional teaching presentation.",
+      "action": "Open PDF",
+      "relative_path": "modules/OS-B04/slides/OS-B04_Presentation_v1.0.2.pdf",
+      "bytes": 868892,
+      "sha256": "3174f97b145ab87d6c60c6c7e3cfa1d3b345bd068b03f1e9c8ca8a443f17593e"
+    },
+    {
+      "key": "addendum",
+      "group": "PRESENT",
+      "label": "Slides addendum",
+      "description": "Review the v1.2 additions: charts, comparisons and release readiness.",
+      "action": "Open PDF",
+      "relative_path": "modules/OS-B04/slides/OS-B04_Slides_Addendum_v1.2.pdf",
+      "bytes": 177434,
+      "sha256": "0cbc5671834e1dce4f7c2b8a364563ffef711d56df1ac127517a82d0e7917690"
+    },
+    {
+      "key": "addendum-pptx",
+      "group": "PRESENT",
+      "label": "Editable slides addendum",
+      "description": "Download the addendum slides with speaker notes.",
+      "action": "Download PPTX",
+      "relative_path": "modules/OS-B04/slides/OS-B04_Slides_Addendum_v1.2.pptx",
+      "bytes": 158593,
+      "sha256": "ef1634d51cd62b9735e0ce19a115ab7442a6fac26db842e1206a2a457a367d8f"
+    },
+    {
+      "key": "exercises",
+      "group": "PRACTISE",
+      "label": "Proposed exercises",
+      "description": "Start with the file-upload walkthrough, then complete five assignments and a capstone.",
+      "action": "Open PDF",
+      "relative_path": "modules/OS-B04/practice/OS-B04_Exercises_v1.1.1.pdf",
+      "bytes": 38542,
+      "sha256": "edff0b8c8171dfd60b70f943f68e7cf5295751195e8cc610fba8f90effd7f13d"
+    },
+    {
+      "key": "exercise-six",
+      "group": "PRACTISE",
+      "label": "Exercise six",
+      "description": "Audit an AI-generated chart, a regional comparison and a release table.",
+      "action": "Open PDF",
+      "relative_path": "modules/OS-B04/practice/OS-B04_Exercise_Six_Learner_v1.2.pdf",
+      "bytes": 76552,
+      "sha256": "7a1ca19f3f223c0402839bedfcce20172b3c1b4f32eeda0c9fc836df175e4145"
+    },
+    {
+      "key": "exercise-six-inputs",
+      "group": "DATA",
+      "label": "Exercise six inputs",
+      "description": "Download the chart, data, draft release table and lab code.",
+      "action": "Download ZIP",
+      "relative_path": "modules/OS-B04/practice/OS-B04_Exercise_Six_Inputs_v1.2.zip",
+      "bytes": 56487,
+      "sha256": "b02d68fb489dbc3faa5d49a3616564c137be79b9aa79d6e269f4bfaa21bf2b0d"
+    },
+    {
+      "key": "exercise-six-solutions",
+      "group": "REVIEW",
+      "label": "Exercise six solutions",
+      "description": "Check your exercise six answers after attempting it.",
+      "action": "Open PDF",
+      "relative_path": "modules/OS-B04/solutions/OS-B04_Exercise_Six_Practice_Solutions_v1.2.pdf",
+      "bytes": 85090,
+      "sha256": "419c01bd3f83127e644c62d60d3002688aba07304eaa6aeb2537c6635535404d"
+    },
+    {
+      "key": "solutions",
+      "group": "REVIEW",
+      "label": "Exercise solutions",
+      "description": "Review worked AI drafts, corrections, source checks and the rubric after practice.",
+      "action": "Open PDF",
+      "relative_path": "modules/OS-B04/solutions/OS-B04_Solutions_v1.1.1.pdf",
+      "bytes": 34911,
+      "sha256": "9f08ad70d832b4b1ef6a9289dfe71c6d319511b2e7593657541a01bfb3da4a60"
+    },
+    {
+      "key": "notebook",
+      "group": "ANALYSE",
+      "label": "Standalone practical notebook",
+      "description": "Generate checked results, upload folders and copy-ready prompts.",
+      "action": "Download notebook",
+      "relative_path": "modules/OS-B04/notebook/OS-B04_Standalone_Notebook_v1.2.ipynb",
+      "bytes": 516748,
+      "sha256": "4be6da1aad68e5d4a0e0dac8ae3c4a7931564000323dc00aab58b9680f70bcc6"
+    },
+    {
+      "key": "brief",
+      "group": "BRIEF",
+      "label": "Executive brief",
+      "description": "Review the management decisions, human responsibilities and implementation approach.",
+      "action": "Open PDF",
+      "relative_path": "modules/OS-B04/executive/OS-B04_Executive_Brief_v1.2.pdf",
+      "bytes": 59706,
+      "sha256": "3ebf3b0c68c74181b213278155cee7be7d579621ece0fa51a00512ca807d176a"
+    }
+  ]
+}

@@ -21,6 +21,11 @@ Each module is released under its own tag; the module pages on https://srai.mbay
 | `OS-A02` | AI Concepts for Official Statisticians | 1.0 | `os-a02-v1.0.0` |
 | `OS-A03` | Professional Obligations | 1.0 | `os-a03-v1.0.0` |
 | `OS-A04` | Use-Case Framing with a Principles Screen | 2.0 | `os-a04-v2.0.0` |
+| `OS-B01` | Information Retrieval and Synthesis with a Claim Ledger | 1.0 | `os-b01-v1.0.0` |
+| `OS-B02` | Drafting and Editing with a Meaning-Preservation Redline | 1.0 | `os-b02-v1.0.0` |
+| `OS-B03` | Coding and Analysis with Tests | 1.0 | `os-b03-v1.0.0` |
+| `OS-B04` | AI-assisted Tabulation Planning and Analytical Reporting | 1.2 | `os-b04-v1.2.0` |
+| `OS-B05` | Reusable Work Procedures and Locked Testing | 1.0 | `os-b05-v1.0.0` |
 
 Every case is synthetic (fictional country Kintaba). Each module's `release` folder holds its public asset manifest and checksums.
 

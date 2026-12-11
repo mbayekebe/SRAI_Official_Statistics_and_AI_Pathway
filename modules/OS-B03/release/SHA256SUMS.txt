@@ -1,0 +1,11 @@
+e60652ce61c44d1670c3d94539f510b0b3caaf09a4e2ecb9dc5ea61d0baa480f  modules/OS-B03/lesson/OS-B03-M02_Learner_Guide_v1.0.pdf
+02f0e9a13d34e6c231bd969b811ae3e276eb1762039522fb0e35a7aa61d149da  modules/OS-B03/executive/OS-B03_Executive_Brief.pdf
+3c7a9d89a60316acd010517478a807f9471a1e44833b40706574977bf9d44122  modules/OS-B03/slides/OS-B03-M04_Presentation_v1.0.pdf
+a31783f827ec6d6071f29f3d3ec486149bade92505ad506176fcf1558b7e05a8  modules/OS-B03/slides/OS-B03-M04_Presentation_v1.0.pptx
+c67d41c87391ba382c7c832c6337cdc59330e33c2535cc634129e2935f8183fc  modules/OS-B03/practice/OS-B03-M05_Practice_Pack.pdf
+e19b054ff7316b1244ced6333cadf3fc092eaf4ab633a3475ea1761c7f35d668  modules/OS-B03/practice/OS-B03-M05_Training_Workbook.xlsx
+a6f25003736f63482a7c3c7be0c4e1b841c4cf41e2523e0ff9cae641dab4dc66  modules/OS-B03/practice/OS-B03-M05_Practice_Scripts_v1.0.zip
+3b20f669ff3ad4a9c84335b868eb1d7f4775c93febd713676f42fc53aba9f83b  modules/OS-B03/data/OS-B03-M06_Controlled_Inputs.pdf
+96896d14048b071d7604eb01d82e953849f82351b1dcd82ac44cc19d77a13697  modules/OS-B03/data/OS-B03-M06_Data_v1.0.zip
+a60fa77bbda3f25e4f066c0d9bdcdc5643697d9056476e711289aa8acf1502c0  modules/OS-B03/assessment/OS-B03-M08_Learner_Assessment_v1.0.pdf
+61aae6d603a34df39819d2c85d65e80ce6ba4a120307420c0652d462697fc771  modules/OS-B03/assessment/OS-B03-M08_Assessment_Files_v1.0.zip

@@ -1,0 +1,123 @@
+{
+  "module": "OS-B05",
+  "title": "Reusable Work Procedures and Locked Testing",
+  "status": "released",
+  "approved": "2026-12-11",
+  "target_version": "1.0",
+  "target_tag": "os-b05-v1.0.0",
+  "required_product": "Procedure card, locked test and register entry",
+  "public_assets": 11,
+  "note": "Learner-facing files only. Facilitator guides, answer guides, assessor keys, reassessment cases and release records are not public.",
+  "assets": [
+    {
+      "key": "lesson",
+      "group": "LEARN",
+      "label": "Learner guide",
+      "description": "Study the reusable work procedures and locked testing lesson.",
+      "action": "Open PDF",
+      "relative_path": "modules/OS-B05/lesson/OS-B05-M02_Learner_Guide_v1.0.pdf",
+      "bytes": 129997,
+      "sha256": "b966ab7943b2a366e2c3ad79da3bcf8e79685de243b4bfbefb1631ef2f80ccec"
+    },
+    {
+      "key": "brief",
+      "group": "BRIEF",
+      "label": "Executive brief",
+      "description": "Review the leadership decisions and controls.",
+      "action": "Open PDF",
+      "relative_path": "modules/OS-B05/executive/OS-B05_Executive_Brief.pdf",
+      "bytes": 46301,
+      "sha256": "58108e193b5f1718bafce12c487ce496a67b7dd400505d298073aa6729428785"
+    },
+    {
+      "key": "presentation",
+      "group": "PRESENT",
+      "label": "Lesson presentation",
+      "description": "Review the lesson slides.",
+      "action": "Open PDF",
+      "relative_path": "modules/OS-B05/slides/OS-B05-M04_Presentation_v1.0.pdf",
+      "bytes": 114424,
+      "sha256": "e710621690f3bc1786146faf48a803b512cf97fb6674399ec50be92f939e14d0"
+    },
+    {
+      "key": "presentation-pptx",
+      "group": "PRESENT",
+      "label": "Editable presentation",
+      "description": "Download the PowerPoint with speaker notes.",
+      "action": "Download PPTX",
+      "relative_path": "modules/OS-B05/slides/OS-B05-M04_Presentation_v1.0.pptx",
+      "bytes": 74088,
+      "sha256": "b87df6bc8a0752a16046683179d580b1933d273aea5a3cced294d4e19b3cf2ca"
+    },
+    {
+      "key": "practice",
+      "group": "PRACTISE",
+      "label": "Practice pack",
+      "description": "Work through the guided tasks and templates.",
+      "action": "Open PDF",
+      "relative_path": "modules/OS-B05/practice/OS-B05-M05_Practice_Pack.pdf",
+      "bytes": 60404,
+      "sha256": "20ac807a0aa5674dbd0f5f8ff757a476e24ed7984e7e32c61a7bf950ebf8490a"
+    },
+    {
+      "key": "workbook",
+      "group": "PRACTISE",
+      "label": "Training workbook",
+      "description": "Complete the practice without code.",
+      "action": "Open workbook",
+      "relative_path": "modules/OS-B05/practice/OS-B05-M05_Training_Workbook.xlsx",
+      "bytes": 52436,
+      "sha256": "35deb9d404a9bebcb7a9b3f034ecbab555a7aaa584d46d004b565de7e35fa7ed"
+    },
+    {
+      "key": "notebook",
+      "group": "ANALYSE",
+      "label": "Locked test simulator notebook",
+      "description": "Run the locked test on two tool versions and decide.",
+      "action": "Download notebook",
+      "relative_path": "modules/OS-B05/notebook/OS-B05_Locked_Test_Simulator_v1.0.ipynb",
+      "bytes": 17859,
+      "sha256": "d4afb473cf1732a2ba3db260e9a2e6ff9c3dc9fe16b4128ca7bedf18ae1e384a"
+    },
+    {
+      "key": "inputs",
+      "group": "DATA",
+      "label": "Controlled inputs",
+      "description": "Read the case, the procedure card template and the test rules.",
+      "action": "Open PDF",
+      "relative_path": "modules/OS-B05/data/OS-B05-M06_Controlled_Inputs.pdf",
+      "bytes": 86922,
+      "sha256": "82ea1721761fe15b0fa839d7b8d948e91eeb5be5ee1c73f477097d2dd529f904"
+    },
+    {
+      "key": "data",
+      "group": "DATA",
+      "label": "Practice data",
+      "description": "Download the synthetic files used in practice.",
+      "action": "Download ZIP",
+      "relative_path": "modules/OS-B05/data/OS-B05-M06_Data_v1.0.zip",
+      "bytes": 5960,
+      "sha256": "0406e20038e4164c48f530341fc8004d634bb9f289cc67e4c30286b7c7f9d398"
+    },
+    {
+      "key": "assessment",
+      "group": "ASSESS",
+      "label": "Learner assessment",
+      "description": "Use the independent case, rubric and critical failures.",
+      "action": "Open PDF",
+      "relative_path": "modules/OS-B05/assessment/OS-B05-M08_Learner_Assessment_v1.0.pdf",
+      "bytes": 61096,
+      "sha256": "389057ce025a319bdde1072d2e689c3629804c90687dff8801e8788ac61cbb46"
+    },
+    {
+      "key": "assessment-files",
+      "group": "ASSESS",
+      "label": "Assessment files",
+      "description": "Download the locked test for the independent case.",
+      "action": "Download ZIP",
+      "relative_path": "modules/OS-B05/assessment/OS-B05-M08_Assessment_Files_v1.0.zip",
+      "bytes": 1549,
+      "sha256": "5e839cda44d8552f4db2c7c9ac0ca73417d10ae1f6b71c889e64edfa3b324af1"
+    }
+  ]
+}

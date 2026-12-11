@@ -1,0 +1,113 @@
+{
+  "module": "OS-B02",
+  "title": "Drafting and Editing with a Meaning-Preservation Redline",
+  "status": "released",
+  "approved": "2026-12-11",
+  "target_version": "1.0",
+  "target_tag": "os-b02-v1.0.0",
+  "required_product": "Redlined text with change log",
+  "public_assets": 10,
+  "note": "Learner-facing files only. Facilitator guides, answer guides, assessor keys, reassessment cases and release records are not public.",
+  "assets": [
+    {
+      "key": "lesson",
+      "group": "LEARN",
+      "label": "Learner guide",
+      "description": "Study the drafting and editing with a meaning-preservation redline lesson.",
+      "action": "Open PDF",
+      "relative_path": "modules/OS-B02/lesson/OS-B02-M02_Learner_Guide_v1.0.pdf",
+      "bytes": 119705,
+      "sha256": "1c6c610dbfdca90f757f9bb7815f11669742ecc4d1d01e02cf901c388320be7c"
+    },
+    {
+      "key": "brief",
+      "group": "BRIEF",
+      "label": "Executive brief",
+      "description": "Review the leadership decisions and controls.",
+      "action": "Open PDF",
+      "relative_path": "modules/OS-B02/executive/OS-B02_Executive_Brief.pdf",
+      "bytes": 46192,
+      "sha256": "7afba6c0c0b9a61615d2e9c1d91a2ae06f4b09b75f48b98539cd66b723f1a259"
+    },
+    {
+      "key": "presentation",
+      "group": "PRESENT",
+      "label": "Lesson presentation",
+      "description": "Review the lesson slides.",
+      "action": "Open PDF",
+      "relative_path": "modules/OS-B02/slides/OS-B02-M04_Presentation_v1.0.pdf",
+      "bytes": 120838,
+      "sha256": "f240099245d7ceab91483d19a25d6f11d7f4bafdda2f8557616a86c0fe74d032"
+    },
+    {
+      "key": "presentation-pptx",
+      "group": "PRESENT",
+      "label": "Editable presentation",
+      "description": "Download the PowerPoint with speaker notes.",
+      "action": "Download PPTX",
+      "relative_path": "modules/OS-B02/slides/OS-B02-M04_Presentation_v1.0.pptx",
+      "bytes": 77911,
+      "sha256": "64373827a1555e14947605b03580eeed3282460ca2c13ba1b4aa91645b7e578b"
+    },
+    {
+      "key": "practice",
+      "group": "PRACTISE",
+      "label": "Practice pack",
+      "description": "Work through the guided tasks and templates.",
+      "action": "Open PDF",
+      "relative_path": "modules/OS-B02/practice/OS-B02-M05_Practice_Pack.pdf",
+      "bytes": 106428,
+      "sha256": "378bccedb1f5ebcc0056177631b822331b4037c7a0dee38f442e55845cdfa571"
+    },
+    {
+      "key": "workbook",
+      "group": "PRACTISE",
+      "label": "Training workbook",
+      "description": "Complete the practice without code.",
+      "action": "Open workbook",
+      "relative_path": "modules/OS-B02/practice/OS-B02-M05_Training_Workbook.xlsx",
+      "bytes": 14328,
+      "sha256": "322cb58d0fe3ee5d11d4c23a9e20ba99c9eb5ff72ee7a083f648c02b5497143e"
+    },
+    {
+      "key": "notebook",
+      "group": "ANALYSE",
+      "label": "Redline helper notebook",
+      "description": "Flag figures, qualifiers and caveats that changed.",
+      "action": "Download notebook",
+      "relative_path": "modules/OS-B02/notebook/OS-B02_Redline_Helper_v1.0.ipynb",
+      "bytes": 20380,
+      "sha256": "6a2a5894260ca27c27486caa75c5b95cb1db869aa1662e655ff85a4b70233c90"
+    },
+    {
+      "key": "inputs",
+      "group": "DATA",
+      "label": "Controlled inputs",
+      "description": "Read the approved texts and AI-edited versions.",
+      "action": "Open PDF",
+      "relative_path": "modules/OS-B02/data/OS-B02-M06_Controlled_Inputs.pdf",
+      "bytes": 106120,
+      "sha256": "a037b22629a45b6023dd78137343ac0494349d6dac586859c6f4087dd2ce0f4b"
+    },
+    {
+      "key": "data",
+      "group": "DATA",
+      "label": "Practice data",
+      "description": "Download the synthetic files used in practice.",
+      "action": "Download ZIP",
+      "relative_path": "modules/OS-B02/data/OS-B02-M06_Data_v1.0.zip",
+      "bytes": 2455,
+      "sha256": "60362e872d713bbfddba3fcb9be5cc3584165ddacc1b2ec9daa2b333d82643ff"
+    },
+    {
+      "key": "assessment",
+      "group": "ASSESS",
+      "label": "Learner assessment",
+      "description": "Use the independent case, rubric and critical failures.",
+      "action": "Open PDF",
+      "relative_path": "modules/OS-B02/assessment/OS-B02-M08_Learner_Assessment_v1.0.pdf",
+      "bytes": 72596,
+      "sha256": "29b7821b0c4fdf8738b194bbb2e15d7a5938336a79012cf86a95c05ae080592d"
+    }
+  ]
+}

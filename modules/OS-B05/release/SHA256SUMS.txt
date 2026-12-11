@@ -1,0 +1,11 @@
+b966ab7943b2a366e2c3ad79da3bcf8e79685de243b4bfbefb1631ef2f80ccec  modules/OS-B05/lesson/OS-B05-M02_Learner_Guide_v1.0.pdf
+58108e193b5f1718bafce12c487ce496a67b7dd400505d298073aa6729428785  modules/OS-B05/executive/OS-B05_Executive_Brief.pdf
+e710621690f3bc1786146faf48a803b512cf97fb6674399ec50be92f939e14d0  modules/OS-B05/slides/OS-B05-M04_Presentation_v1.0.pdf
+b87df6bc8a0752a16046683179d580b1933d273aea5a3cced294d4e19b3cf2ca  modules/OS-B05/slides/OS-B05-M04_Presentation_v1.0.pptx
+20ac807a0aa5674dbd0f5f8ff757a476e24ed7984e7e32c61a7bf950ebf8490a  modules/OS-B05/practice/OS-B05-M05_Practice_Pack.pdf
+35deb9d404a9bebcb7a9b3f034ecbab555a7aaa584d46d004b565de7e35fa7ed  modules/OS-B05/practice/OS-B05-M05_Training_Workbook.xlsx
+d4afb473cf1732a2ba3db260e9a2e6ff9c3dc9fe16b4128ca7bedf18ae1e384a  modules/OS-B05/notebook/OS-B05_Locked_Test_Simulator_v1.0.ipynb
+82ea1721761fe15b0fa839d7b8d948e91eeb5be5ee1c73f477097d2dd529f904  modules/OS-B05/data/OS-B05-M06_Controlled_Inputs.pdf
+0406e20038e4164c48f530341fc8004d634bb9f289cc67e4c30286b7c7f9d398  modules/OS-B05/data/OS-B05-M06_Data_v1.0.zip
+389057ce025a319bdde1072d2e689c3629804c90687dff8801e8788ac61cbb46  modules/OS-B05/assessment/OS-B05-M08_Learner_Assessment_v1.0.pdf
+5e839cda44d8552f4db2c7c9ac0ca73417d10ae1f6b71c889e64edfa3b324af1  modules/OS-B05/assessment/OS-B05-M08_Assessment_Files_v1.0.zip

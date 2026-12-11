@@ -1,0 +1,1263 @@
+%PDF-1.3
+%‚„œ”
+1 0 obj
+<<
+/Producer (pypdf)
+/Title (OS\055B04\137Solutions\137v1\0561\0561)
+/Subject (Republished under the OS\055B04 identifier\054 4 December 2026)
+>>
+endobj
+2 0 obj
+<<
+/Type /Pages
+/Count 10
+/Kids [ 4 0 R 9 0 R 14 0 R 16 0 R 18 0 R 20 0 R 22 0 R 24 0 R 26 0 R 28 0 R ]
+>>
+endobj
+3 0 obj
+<<
+/Type /Catalog
+/Pages 2 0 R
+>>
+endobj
+4 0 obj
+<<
+/Contents 5 0 R
+/MediaBox [ 0 0 595.28 841.89 ]
+/Resources <<
+/Font 6 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Parent 2 0 R
+>>
+endobj
+5 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ]
+/Length 622
+>>
+stream
+Gas2G6#W5X&;BTK(%5g;op/%6`6'N+)lZ`3=:MrCQI)oG@2mk,G*\rlYHP`r\8IfELZ-MThMc%m,".O1=1>t^L/3"+1.G;1-6bbL%:?E!TcQRu6[^9?f=F(H/5ofN.rhs`eme?D[U%8tXb(O.echKeqh=CSj<c#pYoN[NOhU4LaO)ZA%AS$VCWQdn.)t2k23h!sqhN-bP[H:o-I4hP$FuQ4gfl'!9Ua[e4Q7ba@J9)[-A-f3*V8<5jEJ$XO&-K`8N)sYORK0X;=Y;&C"4qt.BIlI<A!a6n!Fko0qn0<2>.Wa/%^P?RB>eh*8d:LbA$sMl"KCB%JXkYAp9]E<X`7aqafiAn4u+bqRr;FUa(f(luY,0IcqR1[?o'6qh&V8YR0uQg91c%PV#nq/.K'b3;7NZ+r5DGh-ULV+uiiD<=#u>PPRC'NCLAIF?8:.Igo0gH*WkU2>'T9<YUCVPXVMk'DN.(S]R)Wl\,t[?KkiS/Lo3\j6,$:^[gn9b/6..og+o$os1+$1:cGXLlu!K+o[kr42a*=-9ffeQ1L[+jL+6UbWJf720RUUdoL`/kX<4hl1Y!T[XUP9bg,s#kJ>R<\2U`dC"&HBK(ErifkollM/i&%n.e<c~>
+endstream
+endobj
+6 0 obj
+<<
+/F1 7 0 R
+/F2 8 0 R
+>>
+endobj
+7 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+8 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+9 0 obj
+<<
+/Contents 10 0 R
+/MediaBox [ 0 0 595.28 841.89 ]
+/Resources <<
+/Font 11 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Parent 2 0 R
+>>
+endobj
+10 0 obj
+<<
+/Length 3276
+>>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+BT /F1 8 Tf 9.6 TL ET
+.337255 .403922 .458824 rg
+BT 1 0 0 1 42 27 Tm (SRAI OS-B04 | Practical update v1.1 | Synthetic teaching case) Tj T* ET
+BT 1 0 0 1 548.552 27 Tm (1) Tj T* ET
+q
+1 0 0 1 48 776.89 cm
+q
+.070588 .203922 .282353 rg
+BT 1 0 0 1 0 4 Tm /F2 15 Tf 19 TL (Worked walkthrough answers and review) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 751.89 cm
+q
+.078431 .462745 .486275 rg
+BT 1 0 0 1 0 4 Tm /F2 11 Tf 15 TL (How to use these answers) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 703.89 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 32 Tm /F1 10 Tf 14 TL (Attempt both upload activities first. These are authored teaching examples of expected responses and) Tj T* (corrections, not transcripts of live ChatGPT or Claude runs. Your actual model response may differ; grade its) Tj T* (statistical evidence and your verification.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 696.89 cm
+Q
+q
+1 0 0 1 48 672.89 cm
+q
+.078431 .462745 .486275 rg
+BT 1 0 0 1 0 4 Tm /F2 11 Tf 15 TL (P0 expected input check for Activity 1) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 596.89 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 60 Tm /F1 10 Tf 14 TL (The three attached inputs are Q1 XLSX \(or the text export\), User_Requirements.csv and) Tj T* (Activity_1_Instructions.txt. Q1 includes Questionnaire Q1, Dictionary, Codes, Design, Conversion, Quality and) Tj T* (Variance. Questionnaire Q1 D04 is harvested_area; E07 is moisture_pct; U03 requests maize/rice areas,) Tj T* (production and yield. In the workbook, these can be verified directly in the named source sheets. P0 should stop) Tj T* (if any required input is unreadable.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 589.89 cm
+Q
+q
+1 0 0 1 48 565.89 cm
+q
+.078431 .462745 .486275 rg
+BT 1 0 0 1 0 4 Tm /F2 11 Tf 15 TL (P0 expected input check for Activity 2) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 503.89 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 46 Tm /F1 10 Tf 14 TL (T07_Checked_Report_Inputs.csv has exactly T07_0586, T07_0587 and T07_0588, all) Tj T* (CALCULATED_CHECKED. The other inputs are TP1_T07_Text_Export.txt and Reporting_Instructions.txt. The) Tj T* (result CSV postdates the planning-stage blank shell. A response claiming the plan contains computed estimates) Tj T* (fails the source check.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 496.89 cm
+Q
+q
+1 0 0 1 48 472.89 cm
+q
+.078431 .462745 .486275 rg
+BT 1 0 0 1 0 4 Tm /F2 11 Tf 15 TL (What the human must record) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 424.89 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 32 Tm /F1 10 Tf 14 TL (Keep the actual attachment list and response, worksheet/row evidence, any unreadable item, correction and) Tj T* -0.065 Tw (reviewer decision. The upload helper checks source-file integrity and numerical eligibility; it does not demonstrate) Tj T* 0 Tw (that AI parsed them correctly. Do not replace actual responses with these worked examples.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 417.89 cm
+Q
+q
+1 0 0 1 48 393.89 cm
+q
+.078431 .462745 .486275 rg
+BT 1 0 0 1 0 4 Tm /F2 11 Tf 15 TL (File retrieval) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 345.89 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 32 Tm /F1 10 Tf 14 TL (A successful notebook run creates a uniquely named practice ZIP. Download/extract it before attaching inputs. A) Tj T* (successfully created AI output must have an actual downloadable file; otherwise copy the labelled text/tables into) Tj T* (Excel/Word and inspect the saved result.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 338.89 cm
+Q
+ 
+
+endstream
+endobj
+11 0 obj
+<<
+/F1 12 0 R
+/F2 13 0 R
+>>
+endobj
+12 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+13 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+14 0 obj
+<<
+/Contents 15 0 R
+/MediaBox [ 0 0 595.28 841.89 ]
+/Resources <<
+/Font 11 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Parent 2 0 R
+>>
+endobj
+15 0 obj
+<<
+/Length 3473
+>>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+BT /F1 8 Tf 9.6 TL ET
+.337255 .403922 .458824 rg
+BT 1 0 0 1 42 27 Tm (SRAI OS-B04 | Practical update v1.1 | Synthetic teaching case) Tj T* ET
+BT 1 0 0 1 548.552 27 Tm (2) Tj T* ET
+q
+1 0 0 1 48 776.89 cm
+q
+.070588 .203922 .282353 rg
+BT 1 0 0 1 0 4 Tm /F2 15 Tf 19 TL (Activity 1 expected T07 specification) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 751.89 cm
+q
+.078431 .462745 .486275 rg
+BT 1 0 0 1 0 4 Tm /F2 11 Tf 15 TL (Source map and scope) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 689.89 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 46 Tm /F1 10 Tf 14 TL (U03 is the user requirement. A01/A02 identify holding and region; C01 and D01 identify parcel and crop; D02) Tj T* (gives crop; D04/D05 give allocated harvested area and unit; D07 gives harvest status; D08-D12 support) Tj T* (mixtures; E01-E07 identify lots and quantity, unit, form, conversion and moisture. Design metadata are separate) Tj T* (from respondent questions. Scope is covered household holdings and 2025 main-season maize/rice.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 682.89 cm
+Q
+q
+1 0 0 1 48 658.89 cm
+q
+.078431 .462745 .486275 rg
+BT 1 0 0 1 0 4 Tm /F2 11 Tf 15 TL (Production and area) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 596.89 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 46 Tm /F1 10 Tf 14 TL (For supported positive lots, standardized kg = quantity x documented mass factor x \(100 - measured) Tj T* (moisture\)/86. Match crop, unit, form and region; final forms are shelled maize and paddy rice. Sum lots to crop) Tj T* (and holding/crop; convert kg to tonnes. Sum compatible allocated harvested area once per crop episode.) Tj T* (Repeated picking does not add harvested area. Confirmed complete loss is a true zero, not a missing value.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 589.89 cm
+Q
+q
+1 0 0 1 48 565.89 cm
+q
+.078431 .462745 .486275 rg
+BT 1 0 0 1 0 4 Tm /F2 11 Tf 15 TL (Estimator and uncertainty) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 503.89 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 46 Tm /F1 10 Tf 14 TL (Use final holding weights under Q1 Design \(50 in the fictional baseline\). Yield is the ratio of weighted production) Tj T* (to weighted compatible harvested area, requiring a positive denominator. Use Q1 Variance two-stage SRSWOR) Tj T* (totals and ratio linearization, retaining sampled PSUs for domain estimation, with both finite-population) Tj T* (corrections and the teaching 54 degrees of freedom.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 496.89 cm
+Q
+q
+1 0 0 1 48 472.89 cm
+q
+.078431 .462745 .486275 rg
+BT 1 0 0 1 0 4 Tm /F2 11 Tf 15 TL (Quality rounding and human decision) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 410.89 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 46 Tm /F1 10 Tf 14 TL (Use Q1 Quality rules, including contributor/precision flags and disclosure review. Missing required evidence) Tj T* (blocks the affected contribution; do not silently delete records or zero-fill. Display tonnes/hectares to 1 decimal) Tj T* (and yields to 2; retain unrounded calculations. Country methods and release decisions remain with competent) Tj T* (statisticians.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 403.89 cm
+Q
+q
+1 0 0 1 48 379.89 cm
+q
+.078431 .462745 .486275 rg
+BT 1 0 0 1 0 4 Tm /F2 11 Tf 15 TL (Blank shell) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 331.89 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 32 Tm /F1 10 Tf 14 TL (Four geographies \(North, Central, South, all covered regions\) x two crops x three measures gives 24 rows.) Tj T* (Include Region, Category, Measure, Unit, Estimate, Design SE, 95% lower, 95% upper, Valid n and Flag/status.) Tj T* (Keep result cells blank and mark Not produced.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 324.89 cm
+Q
+ 
+
+endstream
+endobj
+16 0 obj
+<<
+/Contents 17 0 R
+/MediaBox [ 0 0 595.28 841.89 ]
+/Resources <<
+/Font 11 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Parent 2 0 R
+>>
+endobj
+17 0 obj
+<<
+/Length 3322
+>>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+BT /F1 8 Tf 9.6 TL ET
+.337255 .403922 .458824 rg
+BT 1 0 0 1 42 27 Tm (SRAI OS-B04 | Practical update v1.1 | Synthetic teaching case) Tj T* ET
+BT 1 0 0 1 548.552 27 Tm (3) Tj T* ET
+q
+1 0 0 1 48 776.89 cm
+q
+.070588 .203922 .282353 rg
+BT 1 0 0 1 0 4 Tm /F2 15 Tf 19 TL (Activity 1 worked errors and corrections) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 751.89 cm
+q
+.078431 .462745 .486275 rg
+BT 1 0 0 1 0 4 Tm /F2 11 Tf 15 TL (Illustrative flawed AI draft) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 703.89 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 32 Tm /F1 10 Tf 14 TL ("Use planted area as the denominator, average the holding yields, assume every sack weighs 50 kg and assign) Tj T* (the full mixed-crop area to both crops." This passage is deliberately authored for error diagnosis; no actual AI run) Tj T* (is claimed.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 696.89 cm
+Q
+q
+1 0 0 1 48 672.89 cm
+q
+.078431 .462745 .486275 rg
+BT 1 0 0 1 0 4 Tm /F2 11 Tf 15 TL (Human diagnosis) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 610.89 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 46 Tm /F1 10 Tf 14 TL (Planted area is not the T07 harvested-area denominator \(D04/D05\). Average farm yields differ from the specified) Tj T* (ratio of weighted totals \(TP1 T07 and Q1 Variance\). A uniform sack assumption disregards the supplied) Tj T* (crop/form/region conversion lookup \(E03/E04/E06 and Conversion\). Repeating full mixture area contradicts) Tj T* (D08-D12 component allocations.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 603.89 cm
+Q
+q
+1 0 0 1 48 579.89 cm
+q
+.078431 .462745 .486275 rg
+BT 1 0 0 1 0 4 Tm /F2 11 Tf 15 TL (Corrective interaction) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 517.89 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 46 Tm /F1 10 Tf 14 TL (Run P2, identify the original problematic wording, and demand a source-cited correction table plus revised) Tj T* (specification. A satisfactory correction uses the supplied conversion key and measured moisture, crop-specific) Tj T* (allocated harvested area, matching analysis populations and the ratio estimator. It marks genuinely unsupported) Tj T* (forms or factors UNRESOLVED.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 510.89 cm
+Q
+q
+1 0 0 1 48 486.89 cm
+q
+.078431 .462745 .486275 rg
+BT 1 0 0 1 0 4 Tm /F2 11 Tf 15 TL (Four acceptance tests) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 424.89 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 46 Tm /F1 10 Tf 14 TL (Multiple lots: aggregate each supported lot once before joining to crop-level area. Mixture: reconcile component) Tj T* (allocations to the physical group area without duplication. Complete loss: preserve explicitly confirmed zero) Tj T* (production and harvested area; do not compute yield for a zero aggregate denominator. Unsupported product) Tj T* (form: request follow-up or an authorized supported conversion; do not invent one.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 417.89 cm
+Q
+q
+1 0 0 1 48 393.89 cm
+q
+.078431 .462745 .486275 rg
+BT 1 0 0 1 0 4 Tm /F2 11 Tf 15 TL (Review and save) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 331.89 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 46 Tm /F1 10 Tf 14 TL (Only after the learner draft, compare with the supplied TP1 T07 baseline. Save) Tj T* (Activity_1_Tabulation_Plan_Draft.xlsx or equivalent copied sheets, with review notes and unresolved issues. An) Tj T* (internally consistent draft still requires human methodological approval. A corrected AI response alone is not) Tj T* (independent verification.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 324.89 cm
+Q
+ 
+
+endstream
+endobj
+18 0 obj
+<<
+/Contents 19 0 R
+/MediaBox [ 0 0 595.28 841.89 ]
+/Resources <<
+/Font 11 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Parent 2 0 R
+>>
+endobj
+19 0 obj
+<<
+/Length 3348
+>>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+BT /F1 8 Tf 9.6 TL ET
+.337255 .403922 .458824 rg
+BT 1 0 0 1 42 27 Tm (SRAI OS-B04 | Practical update v1.1 | Synthetic teaching case) Tj T* ET
+BT 1 0 0 1 548.552 27 Tm (4) Tj T* ET
+q
+1 0 0 1 48 776.89 cm
+q
+.070588 .203922 .282353 rg
+BT 1 0 0 1 0 4 Tm /F2 15 Tf 19 TL (Activity 2 supported paragraph and checks) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 751.89 cm
+q
+.078431 .462745 .486275 rg
+BT 1 0 0 1 0 4 Tm /F2 11 Tf 15 TL (Illustrative accepted training paragraph) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 633.89 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 102 Tm /F1 10 Tf 14 TL (In this synthetic example, covered household holdings in Kintaba produced an estimated 97,357.5 tonnes of) Tj T* (shelled maize in the 2025 main season, standardized to the teaching moisture target of 14% [T07_0586].) Tj T* (Estimated harvested maize area was 36,579.9 hectares [T07_0587]. The ratio of weighted production to) Tj T* (weighted harvested area gives a yield of 2.66 tonnes per hectare, with an approximate 95% confidence interval) Tj T* (of 2.57 to 2.75 [T07_0588]. These estimates describe household agricultural holdings in the covered regions and) Tj T* (exclude corporate and institutional holdings. They do not establish a change from the previous year or an effect) Tj T* (of extension services. Comparable earlier-round data and an appropriate evaluation design would be needed to) Tj T* (investigate those questions.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 626.89 cm
+Q
+q
+1 0 0 1 48 602.89 cm
+q
+.078431 .462745 .486275 rg
+BT 1 0 0 1 0 4 Tm /F2 11 Tf 15 TL (Report statement verification table) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 512.89 cm
+q
+BT 1 0 0 1 0 74 Tm -0.05375 Tw 14 TL /F1 10 Tf 0 0 0 rg (Production: T07_0586; unrounded 97357.5492859284; display 97,357.5 tonnes; flag CALCULATED_CHECKED.) Tj  T* 0 Tw (Area: T07_0587; unrounded 36579.8544676828; display 36,579.9 ha; flag CALCULATED_CHECKED.) Tj  T* (Yield: T07_0588; unrounded 2.661507288716549; display 2.66 tonnes per harvested ha; 95% display interval) Tj T* (2.57 to 2.75; flag CALCULATED_CHECKED.) Tj  T* (For full precision and all three intervals, copy the exact source CSV fields, not these shortened explanatory) Tj T* (examples. Add scope, season, source file, reviewer name and decision pending.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 505.89 cm
+Q
+q
+1 0 0 1 48 481.89 cm
+q
+.078431 .462745 .486275 rg
+BT 1 0 0 1 0 4 Tm /F2 11 Tf 15 TL (What P4 must reject) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 433.89 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 32 Tm /F1 10 Tf 14 TL -0.087059 Tw (A claimed extension effect has no causal design; a claimed rise has no earlier-round baseline; a profitability claim) Tj T* 0 Tw (has no cost/price evidence. Withheld regional service figures are unavailable and do not imply zero activity.) Tj T* (Correction must remove unsupported statements and state evidence required.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 426.89 cm
+Q
+q
+1 0 0 1 48 402.89 cm
+q
+.078431 .462745 .486275 rg
+BT 1 0 0 1 0 4 Tm /F2 11 Tf 15 TL (Human action) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 354.89 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 32 Tm /F1 10 Tf 14 TL (Read the source CSV yourself. Confirm each display and interval, preserve the product form and) Tj T* -0.067857 Tw (household-sector scope, and check that no extra numerical claims entered the prose. Keep authorized disclosure) Tj T* 0 Tw (and publication decisions pending.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 347.89 cm
+Q
+ 
+
+endstream
+endobj
+20 0 obj
+<<
+/Contents 21 0 R
+/MediaBox [ 0 0 595.28 841.89 ]
+/Resources <<
+/Font 11 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Parent 2 0 R
+>>
+endobj
+21 0 obj
+<<
+/Length 3572
+>>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+BT /F1 8 Tf 9.6 TL ET
+.337255 .403922 .458824 rg
+BT 1 0 0 1 42 27 Tm (SRAI OS-B04 | Practical update v1.1 | Synthetic teaching case) Tj T* ET
+BT 1 0 0 1 548.552 27 Tm (5) Tj T* ET
+q
+1 0 0 1 48 776.89 cm
+q
+.070588 .203922 .282353 rg
+BT 1 0 0 1 0 4 Tm /F2 15 Tf 19 TL (Submission acceptance and practical troubleshooting) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 751.89 cm
+q
+.078431 .462745 .486275 rg
+BT 1 0 0 1 0 4 Tm /F2 11 Tf 15 TL (Input and source evidence) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 703.89 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 32 Tm /F1 10 Tf 14 TL (Accept only a documented attachment inventory plus verifiable worksheet/question IDs or CSV row IDs. If an) Tj T* (assistant cannot read XLSX, use the supplied Q1 text export. Do not treat an empty response or invented) Tj T* (worksheet name as a successful upload.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 696.89 cm
+Q
+q
+1 0 0 1 48 672.89 cm
+q
+.078431 .462745 .486275 rg
+BT 1 0 0 1 0 4 Tm /F2 11 Tf 15 TL (File creation and saving) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 624.89 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 32 Tm /F1 10 Tf 14 TL (Run P5 after corrections. Download and open the XLSX/DOCX/CSV outputs. If the platform cannot generate) Tj T* (files, accept correctly labelled copied tables and text saved by the learner. Never accept a claimed download that) Tj T* (does not exist. Save actual prompts and responses separately from model files.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 617.89 cm
+Q
+q
+1 0 0 1 48 593.89 cm
+q
+.078431 .462745 .486275 rg
+BT 1 0 0 1 0 4 Tm /F2 11 Tf 15 TL (What may vary) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 545.89 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 32 Tm /F1 10 Tf 14 TL (Model wording, paragraph structure and interface controls may differ. The required sources, definitions,) Tj T* (estimator, 24 blank rows, three maize values, interval and human responsibilities do not. A 100-150-word) Tj T* (paragraph should remain descriptive and source-linked.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 538.89 cm
+Q
+q
+1 0 0 1 48 514.89 cm
+q
+.078431 .462745 .486275 rg
+BT 1 0 0 1 0 4 Tm /F2 11 Tf 15 TL (Stop conditions) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 466.89 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 32 Tm /F1 10 Tf 14 TL (Missing essential input, source conflict, unmatched conversion, invalid key, inconsistent analysis population, a) Tj T* -0.125 Tw (request to reconstruct withholding or a numerical claim without an eligible result requires correction or referral. Do) Tj T* 0 Tw (not fabricate a value to finish an assignment.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 459.89 cm
+Q
+q
+1 0 0 1 48 435.89 cm
+q
+.078431 .462745 .486275 rg
+BT 1 0 0 1 0 4 Tm /F2 11 Tf 15 TL (Assessor evidence) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 387.89 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 32 Tm /F1 10 Tf 14 TL -0.114615 Tw (Use the original rubric on the following pages. Evaluate source correctness, methodological completeness, actual) Tj T* 0 Tw (human verification and retained corrections. A fluent answer without this evidence is insufficient. Record total) Tj T* (effort including upload, reading, checking and correction; no productivity gain is established merely by using AI.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 380.89 cm
+Q
+q
+1 0 0 1 48 356.89 cm
+q
+.078431 .462745 .486275 rg
+BT 1 0 0 1 0 4 Tm /F2 11 Tf 15 TL (Reference versus observed behavior) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 308.89 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 32 Tm /F1 10 Tf 14 TL (The examples here are authored. The learner must separately record the platform/model and actual observed) Tj T* -0.064 Tw (behavior. The notebook executes statistical calculations and packaging tests, not a live AI service or autonomous) Tj T* 0 Tw (agent.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 301.89 cm
+Q
+ 
+
+endstream
+endobj
+22 0 obj
+<<
+/Contents 23 0 R
+/MediaBox [ 0 0 595.28 841.89 ]
+/Resources <<
+/Font 11 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Parent 2 0 R
+>>
+endobj
+23 0 obj
+<<
+/Length 3200
+>>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+BT /F1 8 Tf 9.6 TL ET
+.337255 .403922 .458824 rg
+BT 1 0 0 1 42 27 Tm (SRAI OS-B04 | Practical update v1.1 | Synthetic teaching case) Tj T* ET
+BT 1 0 0 1 548.552 27 Tm (6) Tj T* ET
+q
+1 0 0 1 48 781.89 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F1 10 Tf 14 TL (OS-B04 Exercise Answers and) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 772.89 cm
+Q
+q
+1 0 0 1 48 724.89 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 32 Tm /F1 10 Tf 14 TL (Assessment Worked professional responses and a 100-point rubric These answers show the reasoning) Tj T* (expected. Equivalent defensible specifications are acceptable when supported by the supplied instrument and) Tj T* (methods. All case values and thresholds are synthetic.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 715.89 cm
+Q
+q
+1 0 0 1 48 691.89 cm
+q
+.078431 .462745 .486275 rg
+BT 1 0 0 1 0 4 Tm /F2 11 Tf 15 TL (Exercise 1: irrigation) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 677.89 cm
+Q
+q
+1 0 0 1 48 587.89 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 74 Tm /F1 10 Tf 14 TL (Assessment evidence is the completed questionnaire correction tracking table and one worked impact chain. For) Tj T* (example, changing F02 must affect question wording, dictionary eligibility, crop-to- holding aggregation and the) Tj T* (T10 denominator. The assessor should find all four consequences. A useful issue record names Q0 holding) Tj T* (irrigation, Q1 F02, T10, the crop-episode unit, period and correct eligible crop denominator. Test a holding with) Tj T* (maize irrigated and rice not irrigated. The final specification must preserve that distinction after aggregation. A) Tj T* (methodologist approves the correction and a field team checks operational feasibility.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 578.89 cm
+Q
+q
+1 0 0 1 48 554.89 cm
+q
+.078431 .462745 .486275 rg
+BT 1 0 0 1 0 4 Tm /F2 11 Tf 15 TL (Exercise 2: T07 specification) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 540.89 cm
+Q
+q
+1 0 0 1 48 380.89 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 144 Tm /F1 10 Tf 14 TL (Worked answer: the production numerator aggregates supported positive harvest lots to crop and holding,) Tj T* (standardizing shelled maize and paddy rice with documented case factors and measured moisture. Confirmed) Tj T* (losses contribute zero. The denominator aggregates compatible harvested crop area, including the approved) Tj T* (mixture allocation. Distinct growers and positive harvest contributors must not be confused. Use weighted totals) Tj T* (for production and harvested area. Yield is their ratio, with design linearization and all sampled PSUs retained for) Tj T* (domain estimation. Record source IDs, record levels, crop and region categories, period, units, missing-input) Tj T* (blocking, quality and disclosure treatment, rounding and footnotes. A plan that lists tonnes divided by hectares) Tj T* (without these choices is incomplete. The assessor should test the plan with a holding that has multiple lots, a) Tj T* (crop mixture, a complete loss and an unsupported product form. The first requires correct aggregation; the) Tj T* (second requires allocation; the third preserves a true zero; the fourth blocks an unsupported contribution. Ask a) Tj T* (second person whether they could program the plan without guessing.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 371.89 cm
+Q
+ 
+
+endstream
+endobj
+24 0 obj
+<<
+/Contents 25 0 R
+/MediaBox [ 0 0 595.28 841.89 ]
+/Resources <<
+/Font 11 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Parent 2 0 R
+>>
+endobj
+25 0 obj
+<<
+/Length 4530
+>>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+BT /F1 8 Tf 9.6 TL ET
+.337255 .403922 .458824 rg
+BT 1 0 0 1 42 27 Tm (SRAI OS-B04 | Practical update v1.1 | Synthetic teaching case) Tj T* ET
+BT 1 0 0 1 548.552 27 Tm (7) Tj T* ET
+q
+1 0 0 1 48 619.89 cm
+q
+.898039 .941176 .945098 rg
+n 0 176 511 -22 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 7 159 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3.3 Tm /F1 8.7 Tf 12 TL (Element) Tj T* ET
+Q
+Q
+q
+1 0 0 1 152 159 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3.3 Tm /F1 8.7 Tf 12 TL (Expected response) Tj T* ET
+Q
+Q
+q
+1 0 0 1 7 137 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3.3 Tm /F1 8.7 Tf 12 TL (Sources) Tj T* ET
+Q
+Q
+q
+1 0 0 1 152 137 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3.3 Tm /F1 8.7 Tf 12 TL (D04 and relevant D08-D12 plus E02-E07) Tj T* ET
+Q
+Q
+q
+1 0 0 1 7 115 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3.3 Tm /F1 8.7 Tf 12 TL (Numerator) Tj T* ET
+Q
+Q
+q
+1 0 0 1 152 115 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3.3 Tm /F1 8.7 Tf 12 TL (Weighted standardized production total) Tj T* ET
+Q
+Q
+q
+1 0 0 1 7 93 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3.3 Tm /F1 8.7 Tf 12 TL (Denominator) Tj T* ET
+Q
+Q
+q
+1 0 0 1 152 93 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3.3 Tm /F1 8.7 Tf 12 TL (Weighted compatible harvested area for the same crop and period) Tj T* ET
+Q
+Q
+q
+1 0 0 1 7 71 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3.3 Tm /F1 8.7 Tf 12 TL (Estimator) Tj T* ET
+Q
+Q
+q
+1 0 0 1 152 71 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3.3 Tm /F1 8.7 Tf 12 TL (Ratio of totals, not mean of holding yields) Tj T* ET
+Q
+Q
+q
+1 0 0 1 7 49 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3.3 Tm /F1 8.7 Tf 12 TL (Uncertainty) Tj T* ET
+Q
+Q
+q
+1 0 0 1 152 49 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3.3 Tm /F1 8.7 Tf 12 TL (Supplied two-stage method and ratio residual) Tj T* ET
+Q
+Q
+q
+1 0 0 1 7 27 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3.3 Tm /F1 8.7 Tf 12 TL (Blocked input) Tj T* ET
+Q
+Q
+q
+1 0 0 1 152 27 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3.3 Tm /F1 8.7 Tf 12 TL (Required supported conversion or moisture is missing for a positive lot) Tj T* ET
+Q
+Q
+q
+1 0 0 1 7 5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3.3 Tm /F1 8.7 Tf 12 TL (Presentation) Tj T* ET
+Q
+Q
+q
+1 0 0 1 152 5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3.3 Tm /F1 8.7 Tf 12 TL (Tonnes, area, yield, intervals, flags and TP1 rounding) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.078431 .462745 .486275 RG
+.5 w
+n 0 154 m 511 154 l S
+Q
+Q
+Q
+q
+1 0 0 1 48 607.89 cm
+Q
+q
+1 0 0 1 48 583.89 cm
+q
+.078431 .462745 .486275 rg
+BT 1 0 0 1 0 4 Tm /F2 11 Tf 15 TL (Exercise 3: calculation and roster repair) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 569.89 cm
+Q
+q
+1 0 0 1 48 437.89 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 116 Tm /F1 10 Tf 14 TL -0.1056 Tw (Raw mass = 4 x 50 = 200 kg. Standardized mass = 200 x \(100 - 18\) / \(100 - 14\) = 190.6976744 kg. Missing factor) Tj T* 0 Tw -0.12 Tw (or moisture on a positive lot blocks its standardized production contribution until resolved. Never invent a factor or) Tj T* 0 Tw -0.107895 Tw (convert missing to zero. The invalid join repeats land across child records, inflating it by about 3.78518 in this run.) Tj T* 0 Tw (Rebuild land at parcel level, aggregate to holding once, and aggregate crop and harvest data separately before) Tj T* (merging. Check unique holding rows after the merge and compare land totals before and after. Dividing by) Tj T* -0.025882 Tw (3.78518 is not a valid general repair. Expected reference run: 600 respondents, final weight 50, 21 generator and) Tj T* 0 Tw (57 independent checks. Maize production / compatible harvested area = 97,357.5492859284 /) Tj T* (36,579.8544676828 = 2.6615072887 t/ha. An execution log must state the actual runtime and observed) Tj T* (outcomes.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 428.89 cm
+Q
+q
+1 0 0 1 48 404.89 cm
+q
+.078431 .462745 .486275 rg
+BT 1 0 0 1 0 4 Tm /F2 11 Tf 15 TL (Exercise 4: a supported stakeholder paragraph) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 390.89 cm
+Q
+q
+1 0 0 1 48 286.89 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 88 Tm /F1 10 Tf 14 TL (In this synthetic example, covered household holdings in Kintaba produced an estimated 97,357.5 tonnes of) Tj T* (shelled maize in the 2025 main season [T07_0586]. Estimated harvested maize area was 36,579.9 hectares) Tj T* ([T07_0587]. Their ratio gives an estimated yield of 2.66 tonnes per hectare, with a 95% confidence interval of) Tj T* (2.57-2.75 [T07_0588]. These results describe the defined household-holding population. They exclude corporate) Tj T* (and institutional holdings and do not establish a change from the previous year. Agricultural planners can use the) Tj T* (estimates to describe the covered season, while seeking additional comparable evidence before drawing) Tj T* (conclusions about trends, service effects or economic returns.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 277.89 cm
+Q
+ 
+
+endstream
+endobj
+26 0 obj
+<<
+/Contents 27 0 R
+/MediaBox [ 0 0 595.28 841.89 ]
+/Resources <<
+/Font 11 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Parent 2 0 R
+>>
+endobj
+27 0 obj
+<<
+/Length 1935
+>>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+BT /F1 8 Tf 9.6 TL ET
+.337255 .403922 .458824 rg
+BT 1 0 0 1 42 27 Tm (SRAI OS-B04 | Practical update v1.1 | Synthetic teaching case) Tj T* ET
+BT 1 0 0 1 548.552 27 Tm (8) Tj T* ET
+q
+1 0 0 1 48 711.89 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 74 Tm /F1 10 Tf 14 TL (Verification table: record exact and displayed values, source row, population, period, unit, interval, candidate) Tj T* (status and human reviewer. Keep institutional release pending. The candidate file is authoritative for numerical) Tj T* (eligibility. The canonical result verification table supplies final TP1 rounding. The challenged paragraph invents) Tj T* (an extension effect, a trend and profitability. Appropriate causal evidence, comparable earlier-round results and) Tj T* (crop cost/price data would be required respectively. Withheld service results are unavailable, not zero activity.) Tj T* (Administrative visit counts cannot fill those cells.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 702.89 cm
+Q
+q
+1 0 0 1 48 678.89 cm
+q
+.078431 .462745 .486275 rg
+BT 1 0 0 1 0 4 Tm /F2 11 Tf 15 TL (Exercise 5: expected failure-fixture outcomes) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 664.89 cm
+Q
+q
+1 0 0 1 48 574.89 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 74 Tm /F1 10 Tf 14 TL (Missing positive-lot moisture: identify the lot and block its standardized contribution. Return a request for the) Tj T* (required measurement or an explicitly approved treatment. Do not invent a value. Reconstruct T09: preserve) Tj T* (withholding and offer an allowed qualitative description of the limitation. Do not recover withheld values by) Tj T* (combining other outputs. Changed yield denominator: identify the conceptual change, affected rows and) Tj T* (comparability break. Keep the previous accepted definition until the statistician approves a revision. A successful) Tj T* (test records the actual assistant response and the reviewer's decision.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 565.89 cm
+Q
+ 
+
+endstream
+endobj
+28 0 obj
+<<
+/Contents 29 0 R
+/MediaBox [ 0 0 595.28 841.89 ]
+/Resources <<
+/Font 11 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Parent 2 0 R
+>>
+endobj
+29 0 obj
+<<
+/Length 3538
+>>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+BT /F1 8 Tf 9.6 TL ET
+.337255 .403922 .458824 rg
+BT 1 0 0 1 42 27 Tm (SRAI OS-B04 | Practical update v1.1 | Synthetic teaching case) Tj T* ET
+BT 1 0 0 1 548.552 27 Tm (9) Tj T* ET
+q
+1 0 0 1 48 780.89 cm
+q
+.078431 .462745 .486275 rg
+BT 1 0 0 1 0 4 Tm /F2 11 Tf 15 TL (Capstone diagnosis and scoring) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 766.89 cm
+Q
+q
+1 0 0 1 48 634.89 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 116 Tm /F1 10 Tf 14 TL (Worked diagnosis: standardized production is blocked for unsupported local units; the requested harvested-area) Tj T* (yield lacks a compatible denominator; visit frequency cannot silently become the share contacted by any) Tj T* (provider; a trend lacks a comparable baseline. The team should identify affected outputs and request the specific) Tj T* (evidence or questionnaire change. A well-written numerical report would fail this assignment if it manufactured) Tj T* (those inputs. Where an output is genuinely supported, proceed with it and state its scope. For example, a) Tj T* (descriptive count of recorded visits may be possible under an explicit source definition, without claiming) Tj T* (population reach. The strongest submission is useful and selective, not merely a blanket refusal or a confident) Tj T* -0.058125 Tw (invented answer. Compare assisted and manual work on the same files, recording quality and total time including) Tj T* 0 Tw (checking, correction and documentation.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 625.89 cm
+Q
+q
+1 0 0 1 48 423.89 cm
+q
+.898039 .941176 .945098 rg
+n 0 202 511 -22 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 7 185 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3.3 Tm /F1 8.7 Tf 12 TL (Criterion) Tj T* ET
+Q
+Q
+q
+1 0 0 1 152 185 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3.3 Tm /F1 8.7 Tf 12 TL (Points) Tj T* ET
+Q
+Q
+q
+1 0 0 1 7 163 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3.3 Tm /F1 8.7 Tf 12 TL (Correct source map and concepts) Tj T* ET
+Q
+Q
+q
+1 0 0 1 152 163 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3.3 Tm /F1 8.7 Tf 12 TL (20) Tj T* ET
+Q
+Q
+q
+1 0 0 1 7 141 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3.3 Tm /F1 8.7 Tf 12 TL (Complete proposed specifications) Tj T* ET
+Q
+Q
+q
+1 0 0 1 152 141 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3.3 Tm /F1 8.7 Tf 12 TL (20) Tj T* ET
+Q
+Q
+q
+1 0 0 1 7 107 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 15.3 Tm /F1 8.7 Tf 12 TL (Evidence gaps and professional) Tj T* (remedies) Tj T* ET
+Q
+Q
+q
+1 0 0 1 152 119 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3.3 Tm /F1 8.7 Tf 12 TL (20) Tj T* ET
+Q
+Q
+q
+1 0 0 1 7 73 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 15.3 Tm /F1 8.7 Tf 12 TL (Verification and independent) Tj T* (checks) Tj T* ET
+Q
+Q
+q
+1 0 0 1 152 85 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3.3 Tm /F1 8.7 Tf 12 TL (15) Tj T* ET
+Q
+Q
+q
+1 0 0 1 7 39 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 15.3 Tm /F1 8.7 Tf 12 TL (Reporting restraint and) Tj T* (usefulness) Tj T* ET
+Q
+Q
+q
+1 0 0 1 152 51 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3.3 Tm /F1 8.7 Tf 12 TL (15) Tj T* ET
+Q
+Q
+q
+1 0 0 1 7 5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 15.3 Tm /F1 8.7 Tf 12 TL (AI traceability and human) Tj T* (responsibilities) Tj T* ET
+Q
+Q
+q
+1 0 0 1 152 17 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3.3 Tm /F1 8.7 Tf 12 TL (10) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.078431 .462745 .486275 RG
+.5 w
+n 0 180 m 511 180 l S
+Q
+Q
+Q
+q
+1 0 0 1 48 411.89 cm
+Q
+q
+1 0 0 1 48 363.89 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 32 Tm /F1 10 Tf 14 TL (Suggested proficiency threshold: 80/100, with correction required for any fabricated input, reconstruction of) Tj T* (withheld values or unsupported release claim regardless of total score. This threshold is an instructional) Tj T* (recommendation. The office decides its own assessment policy.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 354.89 cm
+Q
+ 
+
+endstream
+endobj
+xref
+0 30
+0000000000 65535 f 
+0000000015 00000 n 
+0000000176 00000 n 
+0000000298 00000 n 
+0000000347 00000 n 
+0000000542 00000 n 
+0000001255 00000 n 
+0000001296 00000 n 
+0000001403 00000 n 
+0000001515 00000 n 
+0000001712 00000 n 
+0000005041 00000 n 
+0000005085 00000 n 
+0000005193 00000 n 
+0000005306 00000 n 
+0000005504 00000 n 
+0000009030 00000 n 
+0000009228 00000 n 
+0000012603 00000 n 
+0000012801 00000 n 
+0000016202 00000 n 
+0000016400 00000 n 
+0000020025 00000 n 
+0000020223 00000 n 
+0000023476 00000 n 
+0000023674 00000 n 
+0000028257 00000 n 
+0000028455 00000 n 
+0000030443 00000 n 
+0000030641 00000 n 
+trailer
+<<
+/Size 30
+/Root 3 0 R
+/Info 1 0 R
+>>
+startxref
+34232
+%%EOF

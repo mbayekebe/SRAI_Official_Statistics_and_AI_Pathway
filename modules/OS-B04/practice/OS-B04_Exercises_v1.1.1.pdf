@@ -1,0 +1,1238 @@
+%PDF-1.3
+%‚„œ”
+1 0 obj
+<<
+/Producer (pypdf)
+/Title (OS\055B04\137Exercises\137v1\0561\0561)
+/Subject (Republished under the OS\055B04 identifier\054 4 December 2026)
+>>
+endobj
+2 0 obj
+<<
+/Type /Pages
+/Count 12
+/Kids [ 4 0 R 9 0 R 14 0 R 16 0 R 18 0 R 20 0 R 22 0 R 24 0 R 26 0 R 28 0 R 30 0 R 32 0 R ]
+>>
+endobj
+3 0 obj
+<<
+/Type /Catalog
+/Pages 2 0 R
+>>
+endobj
+4 0 obj
+<<
+/Contents 5 0 R
+/MediaBox [ 0 0 595.28 841.89 ]
+/Resources <<
+/Font 6 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Parent 2 0 R
+>>
+endobj
+5 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ]
+/Length 599
+>>
+stream
+Gas1[>u03/'Rf.GS4ArM094IG`=lo-9q"I-ZBqOgjOcE0>@L+2"5A;''XnBS7sW4oc+3#\QQnct*l"u_D@:j)kMReH)E_LIMD)IicJgqicf9DtdapM:;lk"Ek%f.J7a^2m/+l9[C+4bC#0$kY5k+rqLRF-S-YsOn;O5)BQgop9BXEQ#Ep1RI]EjS>mi,.9*Y4=TRj>oFr0a&s'fk=/$\en=%%g'g=-5k=UcJ'bh9epcYHpUp1nXCFUW=T8"Kf`J?#+JUl>;\9:luHEVoaXt0/0+F+7Xu]V%fLt44.d6K[-Tk-#CmdbrAI::@%L3J(5%Y4)G&u9A'5-p=0EZfa.1;l8np.eqC:e]sDfGEDel*ce8'IlnnEV2.=7FM@Jmu7&aH\n3Im;>&,PC6=oQ1!uEE(,K]IR4?.r3'l8lVLbPT"CZig8/K>eOS+j,FW$Y#(P".kad_9:HUEa1Y)X@]YDsEnSg$85s$,%!-BM$BN\)d)Xo4G(O\d,W]UYP3Ejo#H8]b@ua^9!L!A;mcX\pm4)bpLEA?f\"(02"OY!^\>6d,qRb`Mft7XMn*kS-T6Ygd=`O)0546hm_)U4Z(I`![)eGnc~>
+endstream
+endobj
+6 0 obj
+<<
+/F1 7 0 R
+/F2 8 0 R
+>>
+endobj
+7 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+8 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+9 0 obj
+<<
+/Contents 10 0 R
+/MediaBox [ 0 0 595.28 841.89 ]
+/Resources <<
+/Font 11 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Parent 2 0 R
+>>
+endobj
+10 0 obj
+<<
+/Length 3060
+>>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+BT /F1 8 Tf 9.6 TL ET
+.337255 .403922 .458824 rg
+BT 1 0 0 1 42 27 Tm (SRAI OS-B04 | Practical update v1.1 | Synthetic teaching case) Tj T* ET
+BT 1 0 0 1 548.552 27 Tm (1) Tj T* ET
+q
+1 0 0 1 48 768.89 cm
+q
+.070588 .203922 .282353 rg
+BT 1 0 0 1 0 4 Tm /F2 23 Tf 27 TL (OS-B04 Practical Exercises) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 733.89 cm
+q
+.070588 .203922 .282353 rg
+BT 1 0 0 1 0 4 Tm /F2 15 Tf 19 TL (Start here using ChatGPT or Claude) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 681.89 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 32 Tm /F1 10 Tf 14 TL (Use the supplied files to draft a tabulation plan and a supported analytical paragraph. This practical guide tells) Tj T* (you what to upload, which prompt to run, what response to expect, what to check and what to save. It precedes) Tj T* (the original five assignments and capstone.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 669.89 cm
+Q
+q
+1 0 0 1 48 645.89 cm
+q
+.078431 .462745 .486275 rg
+BT 1 0 0 1 0 4 Tm /F2 11 Tf 15 TL (1 Get the training files) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 597.89 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 32 Tm /F1 10 Tf 14 TL (Download the standalone notebook v1.1 from the OS-B04 lesson page. Open it in VS Code/Jupyter or upload it) Tj T* (to Google Colab. Use a Python kernel with NumPy and SciPy; install with %pip install numpy scipy if needed.) Tj T* (Run all cells and require zero errors. The statistical notebook executes locally; it does not call an AI service.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 589.89 cm
+Q
+q
+1 0 0 1 48 565.89 cm
+q
+.078431 .462745 .486275 rg
+BT 1 0 0 1 0 4 Tm /F2 11 Tf 15 TL (2 Download and extract the generated ZIP) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 517.89 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 32 Tm /F1 10 Tf 14 TL (The final cell prints a uniquely named OS-B04_Practice_Files_srai_os_b04_...zip path and a download link) Tj T* (where supported. In VS Code use that path in your file explorer; in Jupyter use the link or Files panel. In Colab) Tj T* (run the two lines below in a new cell, save the ZIP, then extract it on your computer.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 483.89 cm
+q
+.941176 .960784 .964706 rg
+n -9 -9 517.28 44 re f*
+Q
+q
+BT 1 0 0 1 0 16.8 Tm 13 TL /F1 9.2 Tf 0 0 0 rg (from google.colab import files) Tj  T* (files.download\(str\(DOWNLOAD_ARCHIVE\)\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 456.89 cm
+q
+.078431 .462745 .486275 rg
+BT 1 0 0 1 0 4 Tm /F2 11 Tf 15 TL (3 Keep the exercise PDF beside your AI conversation) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 394.89 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 46 Tm /F1 10 Tf 14 TL (The ZIP contains START_HERE.txt, upload folders for the two activities, prompts/P0.txt through P5.txt, the) Tj T* (original inputs and calculation outputs. Upload the named individual files; do not upload the entire ZIP or) Tj T* (notebook in place of them. If you cannot run the notebook, ask your facilitator for a copy of its generated practice) Tj T* (ZIP. Do not invent a successful execution.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 386.89 cm
+Q
+q
+1 0 0 1 48 374.89 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3.3 Tm /F1 8.7 Tf 12 TL (Lesson and downloads: https://srai.mbayekebe.net/official-statistics/modules/a4/) Tj T* ET
+Q
+Q
+ 
+
+endstream
+endobj
+11 0 obj
+<<
+/F1 12 0 R
+/F2 13 0 R
+>>
+endobj
+12 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+13 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+14 0 obj
+<<
+/Contents 15 0 R
+/MediaBox [ 0 0 595.28 841.89 ]
+/Resources <<
+/Font 11 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Parent 2 0 R
+>>
+endobj
+15 0 obj
+<<
+/Length 3718
+>>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+BT /F1 8 Tf 9.6 TL ET
+.337255 .403922 .458824 rg
+BT 1 0 0 1 42 27 Tm (SRAI OS-B04 | Practical update v1.1 | Synthetic teaching case) Tj T* ET
+BT 1 0 0 1 548.552 27 Tm (2) Tj T* ET
+q
+1 0 0 1 48 776.89 cm
+q
+.070588 .203922 .282353 rg
+BT 1 0 0 1 0 4 Tm /F2 15 Tf 19 TL (Attach files and confirm they can be read) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 751.89 cm
+q
+.078431 .462745 .486275 rg
+BT 1 0 0 1 0 4 Tm /F2 11 Tf 15 TL (ChatGPT) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 703.89 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 32 Tm /F1 10 Tf 14 TL (Open ChatGPT in your institutionally approved account and start a new conversation. Use the attachment/add) Tj T* (control near the message box \(often + or a paperclip\), select the files listed for your activity, and wait until the) Tj T* -0.081053 Tw (attachment cards appear. Paste the prompt text and send it. A filename typed in a message is not an attachment.) Tj T* 0 Tw ET
+Q
+Q
+q
+1 0 0 1 48 696.89 cm
+Q
+q
+1 0 0 1 48 672.89 cm
+q
+.078431 .462745 .486275 rg
+BT 1 0 0 1 0 4 Tm /F2 11 Tf 15 TL (Claude) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 624.89 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 32 Tm /F1 10 Tf 14 TL (Open Claude and start a new conversation. Use + and Add files or photos, or drag the specified files into the) Tj T* (chat. Wait until they appear, paste the prompt and send. XLSX reading requires code execution and file creation) Tj T* (enabled where available and permitted. Otherwise use the supplied questionnaire text export.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 617.89 cm
+Q
+q
+1 0 0 1 48 593.89 cm
+q
+.078431 .462745 .486275 rg
+BT 1 0 0 1 0 4 Tm /F2 11 Tf 15 TL (Before the main prompt) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 545.89 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 32 Tm /F1 10 Tf 14 TL (Open prompts/P0.txt in a text editor and copy its complete contents into the message box. P0 asks the assistant) Tj T* (to identify actual files, worksheets and evidence IDs. Continue only when the required inputs are readable. The) Tj T* (filenames, worksheet names and row IDs in this guide are exact; button labels and account limits may vary.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 538.89 cm
+Q
+q
+1 0 0 1 48 514.89 cm
+q
+.078431 .462745 .486275 rg
+BT 1 0 0 1 0 4 Tm /F2 11 Tf 15 TL (If an upload fails) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 466.89 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 32 Tm /F1 10 Tf 14 TL (Check the attachment itself, file type and account permissions. Retry with the individual file, or substitute the) Tj T* (supplied TXT export for Q1 XLSX. For a reporting CSV, preserve every header, row ID, value and flag. Stop if an) Tj T* (essential input remains unreadable. Do not ask AI to guess its contents.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 459.89 cm
+Q
+q
+1 0 0 1 48 435.89 cm
+q
+.078431 .462745 .486275 rg
+BT 1 0 0 1 0 4 Tm /F2 11 Tf 15 TL (Save the work) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 387.89 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 32 Tm /F1 10 Tf 14 TL (Keep a separate folder containing the input versions, copied prompts, actual AI responses, your corrections,) Tj T* (reviewed outputs and unresolved decisions. Record platform/model as displayed, date and total time including) Tj T* (review. Download generated files before closing a temporary runtime.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 380.89 cm
+Q
+q
+1 0 0 1 48 356.89 cm
+q
+.078431 .462745 .486275 rg
+BT 1 0 0 1 0 4 Tm /F2 11 Tf 15 TL (Platform references checked 17 November 2026) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 294.89 cm
+q
+BT 1 0 0 1 0 46 Tm 14 TL /F1 10 Tf 0 0 0 rg (ChatGPT: https://help.openai.com/en/articles/8555545-uploading-files-and-audio-to-chatgpt) Tj  T* (Claude: https://support.claude.com/en/articles/8241126-upload-files-to-claude) Tj  T* (Use the supplied synthetic case. Operational data require institutional authorization and an approved) Tj T* (environment.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 287.89 cm
+Q
+ 
+
+endstream
+endobj
+16 0 obj
+<<
+/Contents 17 0 R
+/MediaBox [ 0 0 595.28 841.89 ]
+/Resources <<
+/Font 11 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Parent 2 0 R
+>>
+endobj
+17 0 obj
+<<
+/Length 3470
+>>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+BT /F1 8 Tf 9.6 TL ET
+.337255 .403922 .458824 rg
+BT 1 0 0 1 42 27 Tm (SRAI OS-B04 | Practical update v1.1 | Synthetic teaching case) Tj T* ET
+BT 1 0 0 1 548.552 27 Tm (3) Tj T* ET
+q
+1 0 0 1 48 776.89 cm
+q
+.070588 .203922 .282353 rg
+BT 1 0 0 1 0 4 Tm /F2 15 Tf 19 TL (Activity 1 upload the questionnaire inputs) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 751.89 cm
+q
+.078431 .462745 .486275 rg
+BT 1 0 0 1 0 4 Tm /F2 11 Tf 15 TL (Open this folder) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 731.89 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F1 10 Tf 14 TL (upload/Activity_1_Questionnaire_to_Plan) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 724.89 cm
+Q
+q
+1 0 0 1 48 700.89 cm
+q
+.078431 .462745 .486275 rg
+BT 1 0 0 1 0 4 Tm /F2 11 Tf 15 TL (Attach exactly these three inputs) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 652.89 cm
+q
+BT 1 0 0 1 0 32 Tm 14 TL /F1 10 Tf 0 0 0 rg (1. Questionnaire_Q1_and_Dictionary.xlsx) Tj  T* (2. User_Requirements.csv) Tj  T* (3. Activity_1_Instructions.txt) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 645.89 cm
+Q
+q
+1 0 0 1 48 621.89 cm
+q
+.078431 .462745 .486275 rg
+BT 1 0 0 1 0 4 Tm /F2 11 Tf 15 TL (Alternative to the Excel file) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 573.89 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 32 Tm /F1 10 Tf 14 TL (If XLSX reading is unavailable, replace the first file with Questionnaire_Q1_Text_Export.txt. It preserves source) Tj T* (worksheet labels and row/question IDs. Do not upload both representations routinely. The other two inputs stay) Tj T* (the same.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 566.89 cm
+Q
+q
+1 0 0 1 48 542.89 cm
+q
+.078431 .462745 .486275 rg
+BT 1 0 0 1 0 4 Tm /F2 11 Tf 15 TL (What each input contributes) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 494.89 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 32 Tm /F1 10 Tf 14 TL (Q1 provides the Questionnaire Q1, Dictionary, Codes, Design, Conversion, Quality and Variance sheets.) Tj T* (User_Requirements.csv preserves U01-U09 from Q0 Requirements; U03 requests maize/rice areas, production) Tj T* (and yield. The instructions define the activity and its review boundary.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 487.89 cm
+Q
+q
+1 0 0 1 48 463.89 cm
+q
+.078431 .462745 .486275 rg
+BT 1 0 0 1 0 4 Tm /F2 11 Tf 15 TL (Run P0 first) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 415.89 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 32 Tm /F1 10 Tf 14 TL (Expected response: the exact attached filenames, readable worksheet/section names, U03 and evidence such) Tj T* (as D04 harvested_area and E07 moisture_pct. Open the files yourself and confirm those references. A confident) Tj T* (file summary without source locations is insufficient.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 408.89 cm
+Q
+q
+1 0 0 1 48 384.89 cm
+q
+.078431 .462745 .486275 rg
+BT 1 0 0 1 0 4 Tm /F2 11 Tf 15 TL (Then draft before viewing the reference plan) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 336.89 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 32 Tm /F1 10 Tf 14 TL (Run P1 on the next page. Do not upload TP1 as the answer before your first draft. Later compare your draft with) Tj T* (inputs/TP1_Tabulation_Specifications.xlsx, worksheet T07. TP1 is the author-defined teaching baseline; it is not) Tj T* (institutional approval.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 329.89 cm
+Q
+q
+1 0 0 1 48 305.89 cm
+q
+.078431 .462745 .486275 rg
+BT 1 0 0 1 0 4 Tm /F2 11 Tf 15 TL (Expected output) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 271.89 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 18 Tm /F1 10 Tf 14 TL (A source map, complete T07 specification, 24-row blank shell, issue tracking table and four edge-case tests.) Tj T* (Estimates remain Not produced. The statistician reviews all methodological choices.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 264.89 cm
+Q
+ 
+
+endstream
+endobj
+18 0 obj
+<<
+/Contents 19 0 R
+/MediaBox [ 0 0 595.28 841.89 ]
+/Resources <<
+/Font 11 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Parent 2 0 R
+>>
+endobj
+19 0 obj
+<<
+/Length 3023
+>>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+BT /F1 8 Tf 9.6 TL ET
+.337255 .403922 .458824 rg
+BT 1 0 0 1 42 27 Tm (SRAI OS-B04 | Practical update v1.1 | Synthetic teaching case) Tj T* ET
+BT 1 0 0 1 548.552 27 Tm (4) Tj T* ET
+q
+1 0 0 1 48 776.89 cm
+q
+.070588 .203922 .282353 rg
+BT 1 0 0 1 0 4 Tm /F2 15 Tf 19 TL (Activity 1 run the drafting prompt) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 738.89 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 18 Tm /F1 10 Tf 14 TL (Copy P1 below, or copy the same complete text from prompts/P1.txt. This is the operational prompt for Exercise) Tj T* (2.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 728.89 cm
+Q
+q
+1 0 0 1 48 512.89 cm
+q
+.941176 .960784 .964706 rg
+n -9 -9 517.28 226 re f*
+Q
+q
+0 0 0 rg
+BT 1 0 0 1 0 198.8 Tm /F1 9.2 Tf 13 TL (ROLE: Assist the responsible agricultural survey methodologist. TASK: Draft the T07 tabulation specification and blank) Tj T* (result shell for maize and rice production, harvested area and aggregate yield, by North, Central, South and all covered) Tj T* (regions. INPUTS: Questionnaire_Q1_and_Dictionary.xlsx \(or the equivalent Questionnaire_Q1_Text_Export.txt\),) Tj T* (User_Requirements.csv U03, and Activity_1_Instructions.txt. SCOPE: fictional Kintaba household agricultural holdings,) Tj T* (2025 main season; exclude corporate and institutional holdings. Use Questionnaire Q1, Dictionary, Codes, Design,) Tj T* (Conversion, Quality and Variance as evidence. RULES: invent no source question, conversion factor, estimator, precision) Tj T* -0.02 Tw (rule or result. Cite source worksheet and question/variable IDs for each substantive specification. Distinguish questionnaire) Tj T* 0 Tw (responses, derived variables and design metadata. Use only supplied fictional teaching assumptions; mark unsupported) Tj T* (decisions UNRESOLVED. Preserve crop/parcel/lot keys, crop mixtures, confirmed loss, missingness and matching) Tj T* (production/area populations. OUTPUT: \(1\) source map; \(2\) specification covering user need, universe, period, domains,) Tj T* (units, keys, conversions and moisture, aggregation order, numerator, denominator, weights, variance, quality/disclosure,) Tj T* (rounding and notes; \(3\) blank shell with 24 rows \(4 geographies x 2 crops x 3 measures\), estimates marked Not produced;) Tj T* (\(4\) issue tracking table; \(5\) four tests covering multiple lots, a crop mixture, complete loss and an unsupported product) Tj T* (form. CHECKS: distinguish ratio of weighted totals from mean of farm yields; reference the supplied two-stage variance) Tj T* (method; require positive compatible harvested-area denominator for yield. HUMAN DECISION: leave methods,) Tj T* (conversions and release approval pending with the statistician. Do not claim institutional approval or field testing.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 494.89 cm
+Q
+q
+1 0 0 1 48 460.89 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 18 Tm /F1 10 Tf 14 TL (Do not accept plausible-looking specifications without checking each source reference. No numerical estimates) Tj T* (are required for this planning activity.) Tj T* ET
+Q
+Q
+ 
+
+endstream
+endobj
+20 0 obj
+<<
+/Contents 21 0 R
+/MediaBox [ 0 0 595.28 841.89 ]
+/Resources <<
+/Font 11 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Parent 2 0 R
+>>
+endobj
+21 0 obj
+<<
+/Length 2776
+>>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+BT /F1 8 Tf 9.6 TL ET
+.337255 .403922 .458824 rg
+BT 1 0 0 1 42 27 Tm (SRAI OS-B04 | Practical update v1.1 | Synthetic teaching case) Tj T* ET
+BT 1 0 0 1 548.552 27 Tm (5) Tj T* ET
+q
+1 0 0 1 48 776.89 cm
+q
+.070588 .203922 .282353 rg
+BT 1 0 0 1 0 4 Tm /F2 15 Tf 19 TL (Activity 1 review correct and save) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 710.89 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 46 Tm /F1 10 Tf 14 TL (Check D04/D05 harvested area and units, D08-D12 mixture allocations, E01-E07 lot) Tj T* (quantity/unit/form/conversion/moisture, compound keys and Design/Quality/Variance rules. Confirm compatible) Tj T* (production and area populations; ratio of weighted totals; both sampling stages; missing-input blocking; and) Tj T* (blank estimates.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 700.89 cm
+Q
+q
+1 0 0 1 48 676.89 cm
+q
+.078431 .462745 .486275 rg
+BT 1 0 0 1 0 4 Tm /F2 11 Tf 15 TL (Run P2 when a draft needs correction) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 577.89 cm
+q
+.941176 .960784 .964706 rg
+n -9 -9 517.28 109 re f*
+Q
+q
+0 0 0 rg
+BT 1 0 0 1 0 81.8 Tm /F1 9.2 Tf 13 TL (Review your Activity 1 draft against the uploaded sources. Check D04 and D05, D08 to D12, E01 to E07, and the Design,) Tj T* (Conversion, Quality and Variance sheets or their text equivalents. Correct any use of planted area as the T07 yield) Tj T* (denominator, average farm yields, repeated full mixture area, assumed sack mass, invented form conversion,) Tj T* (missing-to-zero substitution or premature release claim. Return a correction table with original wording, source evidence,) Tj T* (corrected wording and affected output. Then return the revised specification and blank shell. If the evidence is insufficient,) Tj T* (mark UNRESOLVED and request it rather than guessing. This prompt is a check request, not evidence that your first draft) Tj T* (contained these errors. Human approval remains pending.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 523.89 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 32 Tm /F1 10 Tf 14 TL (After correction, compare your plan with TP1 T07 and record the differences you resolved or referred to the) Tj T* (methodologist. Compare content rather than identical wording. A second AI answer does not independently) Tj T* (validate the first.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 499.89 cm
+q
+.078431 .462745 .486275 rg
+BT 1 0 0 1 0 4 Tm /F2 11 Tf 15 TL (Save the reviewed plan) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 451.89 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 32 Tm /F1 10 Tf 14 TL (Run P5 in the same conversation. Where file creation is available, request Activity_1_Tabulation_Plan_Draft.xlsx) Tj T* (with Source_map, T07_specification, Blank_shell and Issues sheets. Otherwise copy the labelled tables into) Tj T* (Excel. Open the saved file and check IDs, units and blank estimates. Keep human approval pending.) Tj T* ET
+Q
+Q
+ 
+
+endstream
+endobj
+22 0 obj
+<<
+/Contents 23 0 R
+/MediaBox [ 0 0 595.28 841.89 ]
+/Resources <<
+/Font 11 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Parent 2 0 R
+>>
+endobj
+23 0 obj
+<<
+/Length 3204
+>>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+BT /F1 8 Tf 9.6 TL ET
+.337255 .403922 .458824 rg
+BT 1 0 0 1 42 27 Tm (SRAI OS-B04 | Practical update v1.1 | Synthetic teaching case) Tj T* ET
+BT 1 0 0 1 548.552 27 Tm (6) Tj T* ET
+q
+1 0 0 1 48 776.89 cm
+q
+.070588 .203922 .282353 rg
+BT 1 0 0 1 0 4 Tm /F2 15 Tf 19 TL (Activity 2 upload the checked report inputs) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 751.89 cm
+q
+.078431 .462745 .486275 rg
+BT 1 0 0 1 0 4 Tm /F2 11 Tf 15 TL (Start a new conversation and open this folder) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 731.89 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F1 10 Tf 14 TL (upload/Activity_2_Tables_to_Report) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 724.89 cm
+Q
+q
+1 0 0 1 48 700.89 cm
+q
+.078431 .462745 .486275 rg
+BT 1 0 0 1 0 4 Tm /F2 11 Tf 15 TL (Attach exactly these three inputs) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 652.89 cm
+q
+BT 1 0 0 1 0 32 Tm 14 TL /F1 10 Tf 0 0 0 rg (1. T07_Checked_Report_Inputs.csv) Tj  T* (2. TP1_T07_Text_Export.txt) Tj  T* (3. Reporting_Instructions.txt) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 645.89 cm
+Q
+q
+1 0 0 1 48 621.89 cm
+q
+.078431 .462745 .486275 rg
+BT 1 0 0 1 0 4 Tm /F2 11 Tf 15 TL (Use only this numerical evidence) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 573.89 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 32 Tm /F1 10 Tf 14 TL -0.033077 Tw (The CSV contains exactly T07_0586 production, T07_0587 harvested area and T07_0588 aggregate maize yield) Tj T* 0 Tw (for all covered regions. It includes unrounded candidates, supplied display values, 95% intervals, scope and) Tj T* (candidate flags. The notebook checks these values against its reference before preparing the folder.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 566.89 cm
+Q
+q
+1 0 0 1 48 542.89 cm
+q
+.078431 .462745 .486275 rg
+BT 1 0 0 1 0 4 Tm /F2 11 Tf 15 TL (Separate plan status and results) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 480.89 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 46 Tm /F1 10 Tf 14 TL (The TP1 text export preserves the earlier blank plan, including pending-computation notes. The later checked) Tj T* (CSV supplies the numerical evidence for this report exercise. Reporting_Instructions.txt explains scope and) Tj T* (includes the generator and independent-check outcomes from your notebook execution. No source grants) Tj T* (institutional release approval.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 473.89 cm
+Q
+q
+1 0 0 1 48 449.89 cm
+q
+.078431 .462745 .486275 rg
+BT 1 0 0 1 0 4 Tm /F2 11 Tf 15 TL (Run P0 then P3) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 401.89 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 32 Tm /F1 10 Tf 14 TL (P0 must identify all three row IDs and CALCULATED_CHECKED flags. If the assistant cannot read those exact) Tj T* (rows, stop. Then run P3 on the next page. Do not upload internal_estimates.csv, raw records or unrelated) Tj T* (context to recover withheld results.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 394.89 cm
+Q
+q
+1 0 0 1 48 370.89 cm
+q
+.078431 .462745 .486275 rg
+BT 1 0 0 1 0 4 Tm /F2 11 Tf 15 TL (Expected output) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 322.89 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 32 Tm /F1 10 Tf 14 TL (A 100-150-word descriptive paragraph for agricultural planners, a report statement verification table and) Tj T* (unresolved questions. The paragraph should preserve the household-sector scope, main-season period, product) Tj T* (form, source IDs and 95% yield interval.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 315.89 cm
+Q
+ 
+
+endstream
+endobj
+24 0 obj
+<<
+/Contents 25 0 R
+/MediaBox [ 0 0 595.28 841.89 ]
+/Resources <<
+/Font 11 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Parent 2 0 R
+>>
+endobj
+25 0 obj
+<<
+/Length 2524
+>>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+BT /F1 8 Tf 9.6 TL ET
+.337255 .403922 .458824 rg
+BT 1 0 0 1 42 27 Tm (SRAI OS-B04 | Practical update v1.1 | Synthetic teaching case) Tj T* ET
+BT 1 0 0 1 548.552 27 Tm (7) Tj T* ET
+q
+1 0 0 1 48 776.89 cm
+q
+.070588 .203922 .282353 rg
+BT 1 0 0 1 0 4 Tm /F2 15 Tf 19 TL (Activity 2 run the report prompt) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 752.89 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F1 10 Tf 14 TL (Copy P3 below, or copy the same text from prompts/P3.txt. This supplies the practical file route for Exercise 4.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 742.89 cm
+Q
+q
+1 0 0 1 48 578.89 cm
+q
+.941176 .960784 .964706 rg
+n -9 -9 517.28 174 re f*
+Q
+q
+0 0 0 rg
+BT 1 0 0 1 0 146.8 Tm /F1 9.2 Tf 13 TL (ROLE: Assist a statistical report editor. TASK: Draft a 100-150-word descriptive paragraph for agricultural planners and a) Tj T* (report statement verification table. INPUTS: T07_Checked_Report_Inputs.csv, TP1_T07_Text_Export.txt and) Tj T* (Reporting_Instructions.txt. SCOPE: synthetic Kintaba household holdings in all covered regions, 2025 main season,) Tj T* (shelled maize grain at the teaching 14% moisture target. RULES: use only rows T07_0586, T07_0587 and T07_0588, with) Tj T* (nonblank CALCULATED_CHECKED candidates. Use supplied display values and display intervals; do not recompute the) Tj T* -0.017089 Tw (estimate from rounded values or invent a new interval. Include production, harvested area, yield and the 95% yield interval.) Tj T* 0 Tw (Explain the household-sector and seasonal limits. Do not assert trend, extension effects, profitability, real-country findings) Tj T* (or release approval. Do not reconstruct any withheld table. OUTPUT: paragraph with source-row IDs; verification table) Tj T* (containing each numerical claim, row ID, unrounded value, displayed value, unit, interval, scope, candidate status and) Tj T* (reviewer decision pending; unresolved questions. CHECKS: preserve exact CSV values, units and population, and identify) Tj T* (any conflict between sources. HUMAN DECISION: the analyst verifies all claims and the authorized statistical officers) Tj T* (decide disclosure and publication. These are training outputs, not official statistics.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 560.89 cm
+Q
+q
+1 0 0 1 48 526.89 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 18 Tm /F1 10 Tf 14 TL (Expected final displays: 97,357.5 tonnes; 36,579.9 ha; 2.66 tonnes per harvested ha; approximate 95% yield) Tj T* (interval 2.57-2.75. Verify these against the CSV; they remain synthetic teaching results.) Tj T* ET
+Q
+Q
+ 
+
+endstream
+endobj
+26 0 obj
+<<
+/Contents 27 0 R
+/MediaBox [ 0 0 595.28 841.89 ]
+/Resources <<
+/Font 11 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Parent 2 0 R
+>>
+endobj
+27 0 obj
+<<
+/Length 3361
+>>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+BT /F1 8 Tf 9.6 TL ET
+.337255 .403922 .458824 rg
+BT 1 0 0 1 42 27 Tm (SRAI OS-B04 | Practical update v1.1 | Synthetic teaching case) Tj T* ET
+BT 1 0 0 1 548.552 27 Tm (8) Tj T* ET
+q
+1 0 0 1 48 776.89 cm
+q
+.070588 .203922 .282353 rg
+BT 1 0 0 1 0 4 Tm /F2 15 Tf 19 TL (Activity 2 verify and export the result) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 724.89 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 32 Tm /F1 10 Tf 14 TL (Read the three source CSV rows yourself. Match each numerical statement to its row ID and display field. Verify) Tj T* -0.071538 Tw (population, season, product form, units and interval. Reject trend, extension-effect or profitability claims. Withheld) Tj T* 0 Tw (is unavailable, not zero. Use the worked solutions only after making your own attempt.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 700.89 cm
+q
+.078431 .462745 .486275 rg
+BT 1 0 0 1 0 4 Tm /F2 11 Tf 15 TL (Run P4 for a documented audit) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 614.89 cm
+q
+.941176 .960784 .964706 rg
+n -9 -9 517.28 96 re f*
+Q
+q
+0 0 0 rg
+BT 1 0 0 1 0 68.8 Tm /F1 9.2 Tf 13 TL (Audit your Activity 2 response against T07_Checked_Report_Inputs.csv and Reporting_Instructions.txt. Check every) Tj T* (number, row ID, displayed value, unit and 95% interval, plus the population, season and product form. Challenge) Tj T* (unsupported claims about change over time, causation, profitability or withheld results. Return PASS, CORRECT or) Tj T* (UNRESOLVED for each claim with its source evidence. Correct all identified problems and return the revised) Tj T* (100-150-word paragraph and verification table. Do not change a supplied estimate to make prose fit. A second AI review) Tj T* (does not replace the statistician's independent check or authorize release.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 587.89 cm
+q
+.078431 .462745 .486275 rg
+BT 1 0 0 1 0 4 Tm /F2 11 Tf 15 TL (Run P5 to obtain the files) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 501.89 cm
+q
+.941176 .960784 .964706 rg
+n -9 -9 517.28 96 re f*
+Q
+q
+0 0 0 rg
+BT 1 0 0 1 0 68.8 Tm /F1 9.2 Tf 13 TL (Export the reviewed outputs from this activity. If file creation is available, create Activity_1_Tabulation_Plan_Draft.xlsx with) Tj T* (Source_map, T07_specification, Blank_shell and Issues sheets for Activity 1, or Activity_2_Report_Draft.docx plus) Tj T* (Activity_2_Statement_Checks.csv for Activity 2. Include only the relevant activity's outputs. Keep human approval pending) Tj T* (and mark all material Synthetic training case. If file creation is unavailable, return labelled tables and plain text that I can) Tj T* -0.105564 Tw (copy into Excel and Word. Never claim that a file was created or saved unless an actual downloadable file is available. I will) Tj T* 0 Tw (download and inspect the files myself.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 474.89 cm
+q
+.078431 .462745 .486275 rg
+BT 1 0 0 1 0 4 Tm /F2 11 Tf 15 TL (Your submission) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 412.89 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 46 Tm /F1 10 Tf 14 TL (For each activity submit inputs/versions, prompts, actual responses, your source checks and corrections,) Tj T* (reviewed outputs and unresolved decisions. Add the reviewer name and decision pending/accepted for training.) Tj T* (Authored examples in the solution PDF show expected reasoning; they are not evidence that a model produced) Tj T* (those words. The following pages retain the five assignments and capstone.) Tj T* ET
+Q
+Q
+ 
+
+endstream
+endobj
+28 0 obj
+<<
+/Contents 29 0 R
+/MediaBox [ 0 0 595.28 841.89 ]
+/Resources <<
+/Font 11 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Parent 2 0 R
+>>
+endobj
+29 0 obj
+<<
+/Length 2782
+>>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+BT /F1 8 Tf 9.6 TL ET
+.337255 .403922 .458824 rg
+BT 1 0 0 1 42 27 Tm (SRAI OS-B04 | Practical update v1.1 | Synthetic teaching case) Tj T* ET
+BT 1 0 0 1 548.552 27 Tm (9) Tj T* ET
+q
+1 0 0 1 48 781.89 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F1 10 Tf 14 TL (OS-B04 Practical Exercises) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 772.89 cm
+Q
+q
+1 0 0 1 48 696.89 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 60 Tm /F1 10 Tf 14 TL (Five operational assignments and a transfer capstone Submit prompts, AI outputs, your corrections and final) Tj T* (deliverables. Every result in this case is synthetic. You may complete the document route offline. Record) Tj T* (execution as pending where you did not run code. Prompt structure reminder ROLE; TASK; INPUTS and) Tj T* (versions; SCOPE; RULES; OUTPUT; CHECKS; HUMAN DECISION. Use the concrete question and table IDs.) Tj T* (Require evidence locations and unresolved issues.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 687.89 cm
+Q
+q
+1 0 0 1 48 663.89 cm
+q
+.078431 .462745 .486275 rg
+BT 1 0 0 1 0 4 Tm /F2 11 Tf 15 TL (Exercise 1. Correct a questionnaire defect \(20 minutes\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 649.89 cm
+Q
+q
+1 0 0 1 48 573.89 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 60 Tm /F1 10 Tf 14 TL -0.056875 Tw (Q0 records irrigation at holding level, while the desired T10 output concerns irrigation for specific crops. Compare) Tj T* 0 Tw (Q0 and Q1. Produce an issue record with source evidence, statistical consequence, proposed correction,) Tj T* (affected tables, test and responsible human reviewer. Write a complete prompt using the prompt structure in this) Tj T* (guide. Ask AI to propose a correction. Then verify its answer and document effects on wording, dictionary,) Tj T* (eligibility, aggregation and denominator. Do not claim that a synthetic correction has been field- piloted.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 564.89 cm
+Q
+q
+1 0 0 1 48 540.89 cm
+q
+.078431 .462745 .486275 rg
+BT 1 0 0 1 0 4 Tm /F2 11 Tf 15 TL (Exercise 2. Produce the T07 specification \(30 minutes\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 526.89 cm
+Q
+q
+1 0 0 1 48 436.89 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 74 Tm /F1 10 Tf 14 TL -0.113889 Tw (Using current Q1 and its dictionary, specify maize and rice production, harvested area and yield by region. Do not) Tj T* 0 Tw (use computed results as if they were questionnaire evidence. Return universe, domains, source IDs, record) Tj T* (levels and keys, conversions, estimator, missingness, variance, quality rules, rounding and footnotes. Include) Tj T* (tests for several harvest lots, mixtures, complete loss and unsupported product form. AI task: draft the) Tj T* (specification from supplied sources. Human task: approve concepts, conversions, design and quality decisions.) Tj T* (Mark unsupported choices UNRESOLVED.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 427.89 cm
+Q
+ 
+
+endstream
+endobj
+30 0 obj
+<<
+/Contents 31 0 R
+/MediaBox [ 0 0 595.28 841.89 ]
+/Resources <<
+/Font 11 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Parent 2 0 R
+>>
+endobj
+31 0 obj
+<<
+/Length 3694
+>>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+BT /F1 8 Tf 9.6 TL ET
+.337255 .403922 .458824 rg
+BT 1 0 0 1 42 27 Tm (SRAI OS-B04 | Practical update v1.1 | Synthetic teaching case) Tj T* ET
+BT 1 0 0 1 544.104 27 Tm (10) Tj T* ET
+q
+1 0 0 1 48 780.89 cm
+q
+.078431 .462745 .486275 rg
+BT 1 0 0 1 0 4 Tm /F2 11 Tf 15 TL (Exercise 3. Verify a calculation and repair a join \(25) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 766.89 cm
+Q
+q
+1 0 0 1 48 676.89 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 74 Tm /F1 10 Tf 14 TL (minutes\) A lot has four maize sacks, 50 kg per sack and measured moisture 18%. Compute mass at target) Tj T* (moisture 14%. State what happens if the sack factor is missing. A joined dataset gives unweighted land of) Tj T* (6,215.74916034 ha. The separate land roster gives 1,642.12653289 ha. Explain the duplication and design a) Tj T* (repair that also works when harvest-lot counts change. Optional computing extension: run the standalone) Tj T* (notebook v1.1 and independent checks. Reconcile one holding and one region against raw records. Submit) Tj T* (commands and observed validation results, with a plain-language explanation of one assertion.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 667.89 cm
+Q
+q
+1 0 0 1 48 643.89 cm
+q
+.078431 .462745 .486275 rg
+BT 1 0 0 1 0 4 Tm /F2 11 Tf 15 TL (Exercise 4. Draft and challenge a report paragraph \(25 minutes\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 629.89 cm
+Q
+q
+1 0 0 1 48 539.89 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 74 Tm /F1 10 Tf 14 TL (Use candidate rows T07_0586, T07_0587 and T07_0588. Write a 100-150-word paragraph for agricultural) Tj T* (planners, plus a report statement verification table. Use final TP1 rounding. Include population, season, product) Tj T* (form and a 95% interval for yield. Challenge this draft: "Extension caused maize yields to rise to 2.66 t/ha, while) Tj T* (rice became more profitable. The withheld regional service figures imply no activity." Identify each unsupported) Tj T* (assertion and propose specific evidence needed to investigate it. Write a full professional report prompt and) Tj T* (identify what AI may draft and what the statistician must verify.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 530.89 cm
+Q
+q
+1 0 0 1 48 506.89 cm
+q
+.078431 .462745 .486275 rg
+BT 1 0 0 1 0 4 Tm /F2 11 Tf 15 TL (Exercise 5. Test recurring instructions \(20 minutes\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 492.89 cm
+Q
+q
+1 0 0 1 48 416.89 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 60 Tm /F1 10 Tf 14 TL (Adapt the recurring assistant instructions supplied below to a new annual round. Require a source inventory,) Tj T* (comparison with the accepted baseline, affected table list, issue log and human approval pending. Test missing) Tj T* (positive-lot moisture, a request to reconstruct T09 and a changed yield denominator. Submit expected and) Tj T* (observed behavior separately. If you cannot run a configured assistant, use a dedicated conversation or mark) Tj T* (testing pending. Do not describe a saved prompt as a deployed autonomous agent.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 407.89 cm
+Q
+q
+1 0 0 1 48 383.89 cm
+q
+.078431 .462745 .486275 rg
+BT 1 0 0 1 0 4 Tm /F2 11 Tf 15 TL (Reusable instructions for Exercise 5) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 330.89 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 39.3 Tm /F1 8.7 Tf 12 TL (Assist the survey methodologist. Before each new annual round, inventory readable sources and versions; compare with the) Tj T* (accepted baseline; list changed definitions and affected tables; draft corrections with source IDs and tests. Stop for missing) Tj T* (conversion/moisture evidence, duplicated keys, incompatible denominators or requests to recover withheld values. Return a) Tj T* (source map, draft specification, issues and human approval pending. Never invent results or approve release.) Tj T* ET
+Q
+Q
+ 
+
+endstream
+endobj
+32 0 obj
+<<
+/Contents 33 0 R
+/MediaBox [ 0 0 595.28 841.89 ]
+/Resources <<
+/Font 11 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Parent 2 0 R
+>>
+endobj
+33 0 obj
+<<
+/Length 1640
+>>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+BT /F1 8 Tf 9.6 TL ET
+.337255 .403922 .458824 rg
+BT 1 0 0 1 42 27 Tm (SRAI OS-B04 | Practical update v1.1 | Synthetic teaching case) Tj T* ET
+BT 1 0 0 1 544.104 27 Tm (11) Tj T* ET
+q
+1 0 0 1 48 780.89 cm
+q
+.078431 .462745 .486275 rg
+BT 1 0 0 1 0 4 Tm /F2 11 Tf 15 TL (Capstone. A new millet instrument has gaps \(40) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 766.89 cm
+Q
+q
+1 0 0 1 48 620.89 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 130 Tm /F1 10 Tf 14 TL (minutes\) Work on a new fictional millet questionnaire supplied by the facilitator or your office's authorized training) Tj T* (instrument. The user requests regional production, yield and extension contact. The instrument has planted area) Tj T* (but no confirmed harvested area; quantities include local containers with no supplied mass factors; extension) Tj T* (asks about visits, not distinct provider contact. No previous-year estimate is supplied. Your team must produce a) Tj T* (source map, proposed table specification, issue tracking table, revised questions or metadata request,) Tj T* (executable check plan and short report outline. Use AI for at least two tasks and retain the prompts, outputs and) Tj T* (corrections. Do not fabricate a dataset to avoid the evidence gaps. Explain what can be reported now and what) Tj T* (must wait. Deliver a source map, proposed table specification, issue tracking table, revised question or metadata) Tj T* (requests, check plan and report outline. Retain at least two professional AI prompts and your corrections. State) Tj T* (which outputs can proceed now and which must wait.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 611.89 cm
+Q
+ 
+
+endstream
+endobj
+xref
+0 34
+0000000000 65535 f 
+0000000015 00000 n 
+0000000176 00000 n 
+0000000312 00000 n 
+0000000361 00000 n 
+0000000556 00000 n 
+0000001246 00000 n 
+0000001287 00000 n 
+0000001394 00000 n 
+0000001506 00000 n 
+0000001703 00000 n 
+0000004816 00000 n 
+0000004860 00000 n 
+0000004968 00000 n 
+0000005081 00000 n 
+0000005279 00000 n 
+0000009050 00000 n 
+0000009248 00000 n 
+0000012771 00000 n 
+0000012969 00000 n 
+0000016045 00000 n 
+0000016243 00000 n 
+0000019072 00000 n 
+0000019270 00000 n 
+0000022527 00000 n 
+0000022725 00000 n 
+0000025302 00000 n 
+0000025500 00000 n 
+0000028914 00000 n 
+0000029112 00000 n 
+0000031947 00000 n 
+0000032145 00000 n 
+0000035892 00000 n 
+0000036090 00000 n 
+trailer
+<<
+/Size 34
+/Root 3 0 R
+/Info 1 0 R
+>>
+startxref
+37783
+%%EOF

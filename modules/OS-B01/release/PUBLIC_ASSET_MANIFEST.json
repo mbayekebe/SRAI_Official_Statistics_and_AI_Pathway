@@ -1,0 +1,113 @@
+{
+  "module": "OS-B01",
+  "title": "Information Retrieval and Synthesis with a Claim Ledger",
+  "status": "released",
+  "approved": "2026-12-11",
+  "target_version": "1.0",
+  "target_tag": "os-b01-v1.0.0",
+  "required_product": "Cited synthesis with claim ledger",
+  "public_assets": 10,
+  "note": "Learner-facing files only. Facilitator guides, answer guides, assessor keys, reassessment cases and release records are not public.",
+  "assets": [
+    {
+      "key": "lesson",
+      "group": "LEARN",
+      "label": "Learner guide",
+      "description": "Study the information retrieval and synthesis with a claim ledger lesson.",
+      "action": "Open PDF",
+      "relative_path": "modules/OS-B01/lesson/OS-B01-M02_Learner_Guide_v1.0.pdf",
+      "bytes": 147673,
+      "sha256": "871d64bd53bd6d394b29e25e6243687335e16fc6b5b915b6049aed2e8786f65c"
+    },
+    {
+      "key": "brief",
+      "group": "BRIEF",
+      "label": "Executive brief",
+      "description": "Review the leadership decisions and controls.",
+      "action": "Open PDF",
+      "relative_path": "modules/OS-B01/executive/OS-B01_Executive_Brief.pdf",
+      "bytes": 47618,
+      "sha256": "5a47014cd93a2946f55ee75c1203e725db649f18cf4eb11ba85201486626cbcc"
+    },
+    {
+      "key": "presentation",
+      "group": "PRESENT",
+      "label": "Lesson presentation",
+      "description": "Review the lesson slides.",
+      "action": "Open PDF",
+      "relative_path": "modules/OS-B01/slides/OS-B01-M04_Presentation_v1.0.pdf",
+      "bytes": 131002,
+      "sha256": "b02e9ef427ac8852d4c76dd97fd520adf9fcb9516916fbe8243f2bd5bf4ac6df"
+    },
+    {
+      "key": "presentation-pptx",
+      "group": "PRESENT",
+      "label": "Editable presentation",
+      "description": "Download the PowerPoint with speaker notes.",
+      "action": "Download PPTX",
+      "relative_path": "modules/OS-B01/slides/OS-B01-M04_Presentation_v1.0.pptx",
+      "bytes": 80751,
+      "sha256": "e1137fef6159c98a2f311bb08eaa61e37e852b759f61e495d88feaf8e60ce70d"
+    },
+    {
+      "key": "practice",
+      "group": "PRACTISE",
+      "label": "Practice pack",
+      "description": "Work through the guided tasks and templates.",
+      "action": "Open PDF",
+      "relative_path": "modules/OS-B01/practice/OS-B01-M05_Practice_Pack.pdf",
+      "bytes": 88758,
+      "sha256": "438b7850d9a676784426ff40b27297ae811a02075093eb4263c48e4a12b8712f"
+    },
+    {
+      "key": "workbook",
+      "group": "PRACTISE",
+      "label": "Training workbook",
+      "description": "Complete the practice without code.",
+      "action": "Open workbook",
+      "relative_path": "modules/OS-B01/practice/OS-B01-M05_Training_Workbook.xlsx",
+      "bytes": 12016,
+      "sha256": "24302fc9fd9abe9918f4b3d28224328116fd42a85f22dd8ba6165d850da0f8a0"
+    },
+    {
+      "key": "notebook",
+      "group": "ANALYSE",
+      "label": "Ledger checker notebook",
+      "description": "Check a claim ledger for missing sources and statuses.",
+      "action": "Download notebook",
+      "relative_path": "modules/OS-B01/notebook/OS-B01_Ledger_Checker_v1.0.ipynb",
+      "bytes": 19943,
+      "sha256": "c45c4ff3906c616f300a5ddce60a231e451c39b98a66cf6dc89f8f030a7e5d26"
+    },
+    {
+      "key": "sources",
+      "group": "DATA",
+      "label": "Source pack",
+      "description": "Read the synthetic sources S01 to S09.",
+      "action": "Open PDF",
+      "relative_path": "modules/OS-B01/data/OS-B01-M06_Source_Pack.pdf",
+      "bytes": 102980,
+      "sha256": "ba41d79a6a715109d2787f545051e37a61c88c9ca7f40c59e1b1c98520b9bc83"
+    },
+    {
+      "key": "data",
+      "group": "DATA",
+      "label": "Practice data",
+      "description": "Download the synthetic files used in practice.",
+      "action": "Download ZIP",
+      "relative_path": "modules/OS-B01/data/OS-B01-M06_Data_v1.0.zip",
+      "bytes": 4817,
+      "sha256": "df7a7705e8d612dfccfeb5258d39ae6e651136b83eb965893b8cc2f12c7d3233"
+    },
+    {
+      "key": "assessment",
+      "group": "ASSESS",
+      "label": "Learner assessment",
+      "description": "Use the independent case, rubric and critical failures.",
+      "action": "Open PDF",
+      "relative_path": "modules/OS-B01/assessment/OS-B01-M08_Learner_Assessment_v1.0.pdf",
+      "bytes": 71063,
+      "sha256": "3e6e8b735e3a21a7238ee80068871debca08fd23e569236fd7339a4a43d778c7"
+    }
+  ]
+}

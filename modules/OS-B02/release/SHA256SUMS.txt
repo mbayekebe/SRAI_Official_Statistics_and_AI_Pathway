@@ -1,0 +1,10 @@
+1c6c610dbfdca90f757f9bb7815f11669742ecc4d1d01e02cf901c388320be7c  modules/OS-B02/lesson/OS-B02-M02_Learner_Guide_v1.0.pdf
+7afba6c0c0b9a61615d2e9c1d91a2ae06f4b09b75f48b98539cd66b723f1a259  modules/OS-B02/executive/OS-B02_Executive_Brief.pdf
+f240099245d7ceab91483d19a25d6f11d7f4bafdda2f8557616a86c0fe74d032  modules/OS-B02/slides/OS-B02-M04_Presentation_v1.0.pdf
+64373827a1555e14947605b03580eeed3282460ca2c13ba1b4aa91645b7e578b  modules/OS-B02/slides/OS-B02-M04_Presentation_v1.0.pptx
+378bccedb1f5ebcc0056177631b822331b4037c7a0dee38f442e55845cdfa571  modules/OS-B02/practice/OS-B02-M05_Practice_Pack.pdf
+322cb58d0fe3ee5d11d4c23a9e20ba99c9eb5ff72ee7a083f648c02b5497143e  modules/OS-B02/practice/OS-B02-M05_Training_Workbook.xlsx
+6a2a5894260ca27c27486caa75c5b95cb1db869aa1662e655ff85a4b70233c90  modules/OS-B02/notebook/OS-B02_Redline_Helper_v1.0.ipynb
+a037b22629a45b6023dd78137343ac0494349d6dac586859c6f4087dd2ce0f4b  modules/OS-B02/data/OS-B02-M06_Controlled_Inputs.pdf
+60362e872d713bbfddba3fcb9be5cc3584165ddacc1b2ec9daa2b333d82643ff  modules/OS-B02/data/OS-B02-M06_Data_v1.0.zip
+29b7821b0c4fdf8738b194bbb2e15d7a5938336a79012cf86a95c05ae080592d  modules/OS-B02/assessment/OS-B02-M08_Learner_Assessment_v1.0.pdf

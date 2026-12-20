@@ -1,0 +1,11 @@
+b3b516f63e949d017ee3849af5c5f33c00204d247a66013eea8b4e226134f502  modules/OS-C01/lesson/OS-C01-M02_Learner_Guide_v1.0.pdf
+0361c408f75301f34b82af773667827ad222f9bad2e733a1bb838cbe475f9a42  modules/OS-C01/executive/OS-C01_Executive_Brief.pdf
+ae73d73fb9ea17b3bff944bea850d44b068bd82e18c5c6c56f573d69826fc937  modules/OS-C01/slides/OS-C01-M04_Presentation_v1.0.pdf
+03a007bee3dd7f230c9ec25321c638d229a697409f885bd31f3985a8616ded48  modules/OS-C01/slides/OS-C01-M04_Presentation_v1.0.pptx
+b78d639e8b3d51ebb92dbed402ca0e5c78b3b7f0fe55ac8c1b36cf0fd98a8882  modules/OS-C01/practice/OS-C01-M05_Practice_Pack.pdf
+7dd5f57a4d616fa5382a348a6973462d5bcf6576021867a2fee44c24ed280f86  modules/OS-C01/practice/OS-C01-M05_Training_Workbook.xlsx
+5142aed2374f1cfeec8ea03a295c789456484335d1a47237d6dfc35ff1fbae01  modules/OS-C01/notebook/OS-C01_Fitness_for_Use_Notebook_v1.0.ipynb
+91ac5d28d0e14de89a7974b34ce48ababfe1f11df7992e92665c83cd857897ea  modules/OS-C01/data/OS-C01-M06_Controlled_Inputs.pdf
+0ee972798acca5fc3c2dc2c41bbde76957d71a760335886a595829347a7bde0f  modules/OS-C01/data/OS-C01-M06_Data_v1.0.zip
+0fe7006149a07a84737d7c232e57fc506633d12d2944fc518310da40517bafcc  modules/OS-C01/assessment/OS-C01-M08_Learner_Assessment_v1.0.pdf
+b0be4272a97066070b6014b6da5bae941d8e4a53c42fca8205ced72018fd2a33  modules/OS-C01/assessment/OS-C01-M08_Assessment_Files_v1.0.zip

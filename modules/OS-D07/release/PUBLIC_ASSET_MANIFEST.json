@@ -1,0 +1,123 @@
+{
+  "module": "OS-D07",
+  "title": "Making Official Statistics AI-Ready",
+  "status": "released",
+  "approved": "2026-12-20",
+  "target_version": "1.0",
+  "target_tag": "os-d07-v1.0.0",
+  "required_product": "AI-Ready Release Profile",
+  "public_assets": 11,
+  "note": "Learner-facing files only. Facilitator guides, answer guides, assessor keys, reassessment cases and release records are not public.",
+  "assets": [
+    {
+      "key": "lesson",
+      "group": "LEARN",
+      "label": "Learner guide",
+      "description": "Study the making official statistics ai-ready lesson.",
+      "action": "Open PDF",
+      "relative_path": "modules/OS-D07/lesson/OS-D07-M02_Learner_Guide_v1.0.pdf",
+      "bytes": 157140,
+      "sha256": "d491c4bec9ffe2161d85515854e8d4c141f020e9661738043c1a92a59ce22017"
+    },
+    {
+      "key": "brief",
+      "group": "BRIEF",
+      "label": "Executive brief",
+      "description": "Review the leadership decisions and controls.",
+      "action": "Open PDF",
+      "relative_path": "modules/OS-D07/executive/OS-D07_Executive_Brief.pdf",
+      "bytes": 39755,
+      "sha256": "0dcc0eb66fd7297e1c3344a62b53a82f8b681d22247d6a29e7a075bd6de836ba"
+    },
+    {
+      "key": "presentation",
+      "group": "PRESENT",
+      "label": "Lesson presentation",
+      "description": "Review the lesson slides.",
+      "action": "Open PDF",
+      "relative_path": "modules/OS-D07/slides/OS-D07-M04_Presentation_v1.0.pdf",
+      "bytes": 131014,
+      "sha256": "e5f797b0ddb7967c8f7d4189bd2fb151f2c3208db73b5ef04f9e0227e14bee5c"
+    },
+    {
+      "key": "presentation-pptx",
+      "group": "PRESENT",
+      "label": "Editable presentation",
+      "description": "Download the PowerPoint with speaker notes.",
+      "action": "Download PPTX",
+      "relative_path": "modules/OS-D07/slides/OS-D07-M04_Presentation_v1.0.pptx",
+      "bytes": 76749,
+      "sha256": "ed43875e3ec6757913de290071ff47f1b7366d557d2239551467e0fb1a257edb"
+    },
+    {
+      "key": "practice",
+      "group": "PRACTISE",
+      "label": "Practice pack",
+      "description": "Work through the guided tasks and templates.",
+      "action": "Open PDF",
+      "relative_path": "modules/OS-D07/practice/OS-D07-M05_Practice_Pack.pdf",
+      "bytes": 78822,
+      "sha256": "bfdbcb3aee99115f09e06ede286ed485067a4f502cc3809a984ad9dd45a3fb32"
+    },
+    {
+      "key": "workbook",
+      "group": "PRACTISE",
+      "label": "Training workbook",
+      "description": "Complete the practice without code.",
+      "action": "Open workbook",
+      "relative_path": "modules/OS-D07/practice/OS-D07-M05_Training_Workbook.xlsx",
+      "bytes": 18449,
+      "sha256": "73c6ea77c77bb5b5cbeb794e493b521268acdd2c69f6134c4f23b447fd885d16"
+    },
+    {
+      "key": "notebook",
+      "group": "ANALYSE",
+      "label": "AI-ready release notebook",
+      "description": "Validate metadata, check quality fields and confidentiality, and query a simulated API offline.",
+      "action": "Download notebook",
+      "relative_path": "modules/OS-D07/notebook/OS-D07_AI_Ready_Release_Notebook_v1.0.ipynb",
+      "bytes": 33349,
+      "sha256": "a799a291ca1246027879dd9d6a51a57ba09ffc241d9b357dcbb9ce7ea8ba4d72"
+    },
+    {
+      "key": "inputs",
+      "group": "DATA",
+      "label": "Controlled inputs",
+      "description": "Read the draft release files, the approved record, the agreement and the chatbot proposal.",
+      "action": "Open PDF",
+      "relative_path": "modules/OS-D07/data/OS-D07-M06_Controlled_Inputs.pdf",
+      "bytes": 194606,
+      "sha256": "84a6e149cad084aa3f1c0186dea9be5089402fe7dc2f4731809d8c6d75cc9682"
+    },
+    {
+      "key": "data",
+      "group": "DATA",
+      "label": "Practice data",
+      "description": "Download the synthetic files used in practice.",
+      "action": "Download ZIP",
+      "relative_path": "modules/OS-D07/data/OS-D07-M06_Data_v1.0.zip",
+      "bytes": 13028,
+      "sha256": "bd2ef20a5e5356904d20dbfbc1cf70d4303c00f17b621ed846b734003c8bc3bb"
+    },
+    {
+      "key": "assessment",
+      "group": "ASSESS",
+      "label": "Learner assessment",
+      "description": "Use the independent case, rubric and critical failures.",
+      "action": "Open PDF",
+      "relative_path": "modules/OS-D07/assessment/OS-D07-M08_Learner_Assessment_v1.0.pdf",
+      "bytes": 96911,
+      "sha256": "d252c751cec5e32986d5cff9c1e86fc7b5690441e2168c9c38743e2f5df072bc"
+    },
+    {
+      "key": "assessment-files",
+      "group": "ASSESS",
+      "label": "Assessment files",
+      "description": "Download the livestock census draft files and the provider agreement.",
+      "action": "Download ZIP",
+      "relative_path": "modules/OS-D07/assessment/OS-D07-M08_Assessment_Files_v1.0.zip",
+      "bytes": 2076,
+      "sha256": "8f549449cdfe794c2f227fdb2fe8d279dacfc2ca5afc5606245dd830af30b63c"
+    }
+  ]
+}

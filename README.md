@@ -30,6 +30,7 @@ Each module is released under its own tag; the module pages on https://srai.mbay
 | `OS-C04` | Alternative and Research Sources | 1.0 | `os-c04-v1.0.0` |
 | `OS-D06` | Public Information Integrity and Misuse | 1.0 | `os-d06-v1.0.0` |
 | `OS-D07` | Making Official Statistics AI-Ready | 1.0 | `os-d07-v1.0.0` |
+| `OS-F03` | Agricultural Statistics Laboratory | 1.0 | `os-f03-v1.0.0` |
 
 Every case is synthetic (fictional country Kintaba). Each module's `release` folder holds its public asset manifest and checksums.
 

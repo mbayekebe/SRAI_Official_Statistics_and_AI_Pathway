@@ -1,0 +1,133 @@
+{
+  "module": "OS-F03",
+  "title": "Agricultural Statistics Laboratory",
+  "status": "released",
+  "approved": "2027-01-01",
+  "target_version": "1.0",
+  "target_tag": "os-f03-v1.0.0",
+  "required_product": "Earth observation product assurance file",
+  "public_assets": 12,
+  "note": "Learner-facing files only. Facilitator guides, answer guides, assessor keys, reassessment cases and release records are not public.",
+  "assets": [
+    {
+      "key": "lesson",
+      "group": "LEARN",
+      "label": "Learner guide",
+      "description": "Study the agricultural statistics laboratory lesson.",
+      "action": "Open PDF",
+      "relative_path": "modules/OS-F03/lesson/OS-F03-M02_Learner_Guide_v1.0.pdf",
+      "bytes": 140292,
+      "sha256": "af66da712566a5ecf46f331986a353d918798f5c1a264f099df577ef3ddb2c03"
+    },
+    {
+      "key": "brief",
+      "group": "BRIEF",
+      "label": "Executive brief",
+      "description": "Review the leadership decisions and controls.",
+      "action": "Open PDF",
+      "relative_path": "modules/OS-F03/executive/OS-F03_Executive_Brief.pdf",
+      "bytes": 45904,
+      "sha256": "e6814454568f79dd36255b0c0c7469387e695735518d8e9231571b8a6a58e9d2"
+    },
+    {
+      "key": "presentation",
+      "group": "PRESENT",
+      "label": "Lesson presentation",
+      "description": "Review the lesson slides.",
+      "action": "Open PDF",
+      "relative_path": "modules/OS-F03/slides/OS-F03-M04_Presentation_v1.0.pdf",
+      "bytes": 133348,
+      "sha256": "ef3ccab5005677e30f8ba78ff2bdcb683a8ffc2ee6cb8ab60d3c0d4d8dd805e3"
+    },
+    {
+      "key": "presentation-pptx",
+      "group": "PRESENT",
+      "label": "Editable presentation",
+      "description": "Download the PowerPoint with speaker notes.",
+      "action": "Download PPTX",
+      "relative_path": "modules/OS-F03/slides/OS-F03-M04_Presentation_v1.0.pptx",
+      "bytes": 77630,
+      "sha256": "4114c3fd11a8f3e019ed1cbec40a8cc787282f52a3c14a4b5712922030eb28a1"
+    },
+    {
+      "key": "practice",
+      "group": "PRACTISE",
+      "label": "Practice pack",
+      "description": "Work through the guided tasks and templates.",
+      "action": "Open PDF",
+      "relative_path": "modules/OS-F03/practice/OS-F03-M05_Practice_Pack.pdf",
+      "bytes": 57813,
+      "sha256": "d028e09eaa277721c0d76b8b715f37705fbc3bbc12a58997a8b899494e9f2715"
+    },
+    {
+      "key": "workbook",
+      "group": "PRACTISE",
+      "label": "Training workbook",
+      "description": "Complete the practice without code.",
+      "action": "Open workbook",
+      "relative_path": "modules/OS-F03/practice/OS-F03-M05_Training_Workbook.xlsx",
+      "bytes": 80086,
+      "sha256": "31450845204e22515bb0f800e4c8d9f12159fb5a088c0d002bb37ce1a0cd9eaf"
+    },
+    {
+      "key": "notebook",
+      "group": "ANALYSE",
+      "label": "Product assurance notebook",
+      "description": "Lock thresholds, validate the parcel layer, compute the map-corrected area and test the yield model offline.",
+      "action": "Download notebook",
+      "relative_path": "modules/OS-F03/notebook/OS-F03_EO_Product_Assurance_Notebook_v1.0.ipynb",
+      "bytes": 105631,
+      "sha256": "d5f5acf9fe058b8d1ecebe69b831552a6bd74ed587542c43f6f15b123fdde06c"
+    },
+    {
+      "key": "note",
+      "group": "BRIEF",
+      "label": "Twelve checks note",
+      "description": "Read the two-page note on what to check before an Earth observation product feeds an official figure.",
+      "action": "Open PDF",
+      "relative_path": "modules/OS-F03/executive/OS-F03_Twelve_Checks_Note.pdf",
+      "bytes": 64869,
+      "sha256": "0581e797cafb1f021c9759234f8cc1c39a4f75a1314b6e5f6c0e5d612fc973cf"
+    },
+    {
+      "key": "inputs",
+      "group": "DATA",
+      "label": "Controlled inputs",
+      "description": "Read the three products, the uses and the ground data; open the evidence only after locking your thresholds.",
+      "action": "Open PDF",
+      "relative_path": "modules/OS-F03/data/OS-F03-M06_Controlled_Inputs.pdf",
+      "bytes": 121332,
+      "sha256": "2778fa5a21c59714d53d9459e582e425b8a85de05f0987c73af87bab057181a6"
+    },
+    {
+      "key": "data",
+      "group": "DATA",
+      "label": "Practice data",
+      "description": "Download the synthetic files used in practice.",
+      "action": "Download ZIP",
+      "relative_path": "modules/OS-F03/data/OS-F03-M06_Data_v1.0.zip",
+      "bytes": 19077,
+      "sha256": "b99b75fe47a22dacad27841a231dd7f8363d8ca815b48eaaf6fc77bcc00f3854"
+    },
+    {
+      "key": "assessment",
+      "group": "ASSESS",
+      "label": "Learner assessment",
+      "description": "Use the independent case, rubric and critical failures.",
+      "action": "Open PDF",
+      "relative_path": "modules/OS-F03/assessment/OS-F03-M08_Learner_Assessment_v1.0.pdf",
+      "bytes": 70548,
+      "sha256": "2a4b8bdbde28295570a91cceaf09e3697fefd4b5b78d73a80db670ef6775185b"
+    },
+    {
+      "key": "assessment-files",
+      "group": "ASSESS",
+      "label": "Assessment files",
+      "description": "Download the uses and notes of the irrigated rice scheme case. The facilitator issues the benchmark after you lock your thresholds.",
+      "action": "Download ZIP",
+      "relative_path": "modules/OS-F03/assessment/OS-F03-M08_Assessment_Files_v1.0.zip",
+      "bytes": 1024,
+      "sha256": "1aeee66d5adf78290bc3121f1040e9d09dc17bbe3bacdb494388c7a08437948e"
+    }
+  ]
+}
